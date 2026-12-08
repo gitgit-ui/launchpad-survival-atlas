@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "id": "solana_CfSXbygu7WdGQcvwsYNQzSPBgytMRVrRy6TsGKkq5wRo",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "25.6860227889",
+        "base_token_price_native_currency": "0.000000321377110386387",
+        "quote_token_price_usd": "73.2374338212",
+        "quote_token_price_native_currency": "1.0",
+        "base_token_price_quote_token": "0.0000003213771104",
+        "quote_token_price_base_token": "3111609.28293155",
+        "address": "CfSXbygu7WdGQcvwsYNQzSPBgytMRVrRy6TsGKkq5wRo",
+        "name": "JENSEN / SOL",
+        "pool_created_at": "2026-12-01T00:48:04Z",
+        "token_price_usd": "25.6860227889",
+        "fdv_usd": "25686022788.9",
+        "market_cap_usd": null,
+        "price_change_percentage": {
+          "m5": "0",
+          "m15": "0",
+          "m30": "0",
+          "h1": "0",
+          "h6": "0",
+          "h24": "0"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "m15": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "m30": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "h24": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          }
+        },
+        "volume_usd": {
+          "m5": "0.0",
+          "m15": "0.0",
+          "m30": "0.0",
+          "h1": "0.0",
+          "h6": "0.0",
+          "h24": "0.0"
+        },
+        "reserve_in_usd": "0.000000280470068463806"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_F1kk5hf5yhD1ESeX9LigqYKJfrWfx7ZHrobsQaKSfa4K",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "pumpswap",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ]
+}
