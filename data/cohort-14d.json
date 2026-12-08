@@ -1,0 +1,3658 @@
+{
+  "slice": {
+    "age_label": "14d",
+    "age_days": 14,
+    "window_start": "2026-11-24T00:00:00Z",
+    "window_end": "2026-11-24T02:00:00Z",
+    "pools_fetched": 109,
+    "tokens_seen": 106,
+    "excluded_before_window": 8
+  },
+  "tokens": [
+    {
+      "slice": "14d",
+      "mint": "AyEuLCkT6XgxLUBQDoLr5PXxGa3Mte88duVVmESFpump",
+      "symbol": "FartCat",
+      "name": "FartCat",
+      "birth_pool_address": "FppDTXiBNon9Nw1kCjnbRnLEDsAjPNVxjfzYaeaCk11C",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:58:52Z",
+      "top_pool_address": "FppDTXiBNon9Nw1kCjnbRnLEDsAjPNVxjfzYaeaCk11C",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 34.3712,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 39.46634171,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "FppDTXiBNon9Nw1kCjnbRnLEDsAjPNVxjfzYaeaCk11C",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:58:52Z",
+          "reserve_usd": 34.3712,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 39.46634171
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "ycA8Mqn2SENchai9wM5i43jeQ7kiYGSbRiapiofpump",
+      "symbol": "NOAF",
+      "name": "NOAF",
+      "birth_pool_address": "22seqzreyHayd1ZStFx7SDgfbkAQ6NW9k3tzvz3UjYyf",
+      "birth_dex": "pumpswap",
+      "birth_created_at": "2026-11-24T01:57:53Z",
+      "top_pool_address": "FYTCZpgUt6AQhR4RRKyXSSoB6XhsdaspM7ty7EhwYU6T",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1458.2111,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3799847.7639816,
+      "n_pools": 3,
+      "pools": [
+        {
+          "address": "22seqzreyHayd1ZStFx7SDgfbkAQ6NW9k3tzvz3UjYyf",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:57:53Z",
+          "reserve_usd": 1370.8139,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1430.925878471
+        },
+        {
+          "address": "9vkadRYMGoWFCjZUWzmHiMuE4hccBpk5nvJcZUTaNLkn",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:57:53Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 7700.9002742565
+        },
+        {
+          "address": "FYTCZpgUt6AQhR4RRKyXSSoB6XhsdaspM7ty7EhwYU6T",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:00:03Z",
+          "reserve_usd": 1458.2111,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3799847.7639816
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "9UsdCvTA5zgTcg79HTvdoiZtbvVFVz6f7quufZfNswrm",
+      "symbol": "LLM",
+      "name": "Lucia Language Model",
+      "birth_pool_address": "EHvMFXexk4cuDq6374kCyJufcrrr3ec4Efm5kawxS5rv",
+      "birth_dex": "meteora-dbc",
+      "birth_created_at": "2026-11-24T01:56:43Z",
+      "top_pool_address": "EHvMFXexk4cuDq6374kCyJufcrrr3ec4Efm5kawxS5rv",
+      "top_pool_dex": "meteora-dbc",
+      "reserve_usd": 3436.2116,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3376.298763,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "EHvMFXexk4cuDq6374kCyJufcrrr3ec4Efm5kawxS5rv",
+          "dex": "meteora-dbc",
+          "created_at": "2026-11-24T01:56:43Z",
+          "reserve_usd": 3436.2116,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3376.298763
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "EGspmPMf7vfKQ9xJHhjZXvvTjMEPe6H7vNsHTzQDpump",
+      "symbol": "GTABULL",
+      "name": "GTA BULL",
+      "birth_pool_address": "12gu2GeSAKK7kctAGiGw7QU2geJ8iMNqVnYCvFRKMatM",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:32:33Z",
+      "top_pool_address": "ojGgYsgHMRwNeyFVCeK8mzkHyvhZNo4JNVJLhYYwaf2",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 108.2609,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 286.4916626,
+      "n_pools": 3,
+      "pools": [
+        {
+          "address": "12gu2GeSAKK7kctAGiGw7QU2geJ8iMNqVnYCvFRKMatM",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:32:33Z",
+          "reserve_usd": 44.5268685100407,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1023.4156784
+        },
+        {
+          "address": "ojGgYsgHMRwNeyFVCeK8mzkHyvhZNo4JNVJLhYYwaf2",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:56:26Z",
+          "reserve_usd": 108.2609,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 286.4916626
+        },
+        {
+          "address": "7csMsd9ZdHqEviCxQHcKMk1Wk2sEc37cBRownf7x8dt8",
+          "dex": "orca",
+          "created_at": "2026-11-24T02:55:58Z",
+          "reserve_usd": 24.6731,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1217.8534848
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4pgFrPMGiB5G1W1dKB6kb4GVvN59rpiFaVYVtb8epump",
+      "symbol": "HUGGIE",
+      "name": "HUGGIE",
+      "birth_pool_address": "7CpDP57RhHkCbSWQkP1DHLM9UNVLQWFn3hdpfGFbHhX1",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:56:11Z",
+      "top_pool_address": "7CpDP57RhHkCbSWQkP1DHLM9UNVLQWFn3hdpfGFbHhX1",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2999.8305,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 6308.792264,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "7CpDP57RhHkCbSWQkP1DHLM9UNVLQWFn3hdpfGFbHhX1",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:56:11Z",
+          "reserve_usd": 2999.8305,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 6308.792264
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "3toTHK4ndbm7HnkQAUkjvYNswfvoQW6cnGtWUdzaiUc8",
+      "symbol": "POOP",
+      "name": "POOPCOIN",
+      "birth_pool_address": "BKGTpcLGyphasLzEhEgdQJ5xKHZCMrXEzAgaD794xBgT",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:55:03Z",
+      "top_pool_address": "BKGTpcLGyphasLzEhEgdQJ5xKHZCMrXEzAgaD794xBgT",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2104.1398,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2473.614376,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "BKGTpcLGyphasLzEhEgdQJ5xKHZCMrXEzAgaD794xBgT",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:55:03Z",
+          "reserve_usd": 2104.1398,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2473.614376
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "BLwBsQ14WxmB29RXxRHNJhuJofEMzxgxmT4D4PnJpump",
+      "symbol": "IRLClaudia",
+      "name": "RealLifeClaudia",
+      "birth_pool_address": "BmFhMcFzr8wWPMCEJBFi6xqAe8C88ZkePnNfjzPrvXo5",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:53:45Z",
+      "top_pool_address": "BmFhMcFzr8wWPMCEJBFi6xqAe8C88ZkePnNfjzPrvXo5",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1431.8462,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2009.627906,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "BmFhMcFzr8wWPMCEJBFi6xqAe8C88ZkePnNfjzPrvXo5",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:53:45Z",
+          "reserve_usd": 1431.8462,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2009.627906
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "bjg8Echth4r2BsD1FeVpj42qszq79VceNYCa7LSpump",
+      "symbol": "ATX",
+      "name": "ATX",
+      "birth_pool_address": "8Kg5B9yY8kVfteXBbwWgboqS9r81kZ2qsH6DSdcmxAXB",
+      "birth_dex": "pumpswap",
+      "birth_created_at": "2026-11-24T01:53:34Z",
+      "top_pool_address": "8Kg5B9yY8kVfteXBbwWgboqS9r81kZ2qsH6DSdcmxAXB",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1151.6203,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1335.6386254246,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "8Kg5B9yY8kVfteXBbwWgboqS9r81kZ2qsH6DSdcmxAXB",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:53:34Z",
+          "reserve_usd": 1151.6203,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1335.6386254246
+        },
+        {
+          "address": "Htu9jYhKfAJww8rSTU7VWuf6NrtRZWygJPvmydfbwWc9",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:53:34Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 7723.1154345185
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4R5rnh1KFL33ZnDoADAdLMXgQbKQm2X9R7rZT1Kcpump",
+      "symbol": "GTS1",
+      "name": "GTS1",
+      "birth_pool_address": "5vFUZqrA93xYuWAmNY3yF8d6SWyTRpZtvsoiryzMbGqS",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:49:56Z",
+      "top_pool_address": "5vFUZqrA93xYuWAmNY3yF8d6SWyTRpZtvsoiryzMbGqS",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 4670.4192387423,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 27867.3803600909,
+      "n_pools": 4,
+      "pools": [
+        {
+          "address": "5vFUZqrA93xYuWAmNY3yF8d6SWyTRpZtvsoiryzMbGqS",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:49:56Z",
+          "reserve_usd": 4670.4192387423,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 27867.3803600909
+        },
+        {
+          "address": "3uNuSbUumGAY5NFrdyJ2ZgThC5pEA15nMo9dcsAAdBUS",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:51:25Z",
+          "reserve_usd": 1633.2599,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1505.9055299063
+        },
+        {
+          "address": "GXujD4f4f9ShQzq3DS7NuJwcZ2aRCrpn6vucw2mdvFcz",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T03:10:30Z",
+          "reserve_usd": 448.4193,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 23788.5325979277
+        },
+        {
+          "address": "FjyNrzSUVwEaVDL19FkmPjVSNSNw382B5wr6oUpDSko3",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T03:12:12Z",
+          "reserve_usd": 450.1134,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 23700.4811382244
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "H7WEmyFpcp73JcR3NtZoNMW2CpB2uV5jkfohNFVLpump",
+      "symbol": "THRX",
+      "name": "ThreatX",
+      "birth_pool_address": "8PCrJa8wXEWosXeDm8kLoXe78eKN6UEdGvor1wiRx1ym",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:48:47Z",
+      "top_pool_address": "8PCrJa8wXEWosXeDm8kLoXe78eKN6UEdGvor1wiRx1ym",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1256.6323,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1892.0083,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "8PCrJa8wXEWosXeDm8kLoXe78eKN6UEdGvor1wiRx1ym",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:48:47Z",
+          "reserve_usd": 1256.6323,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1892.0083
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "79iurxBP4w6hDmuAW4YdmjQkmjwDseiecGgEjPDXpump",
+      "symbol": "BARRON",
+      "name": "OFFICIAL BARRON",
+      "birth_pool_address": "FmMJXwKrtSBYexrGQedvRNKyjXtrrZNz6uoYYJoXnX56",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:41:54Z",
+      "top_pool_address": "FmMJXwKrtSBYexrGQedvRNKyjXtrrZNz6uoYYJoXnX56",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 3569.91996099159,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 6682.6999187947,
+      "n_pools": 3,
+      "pools": [
+        {
+          "address": "FmMJXwKrtSBYexrGQedvRNKyjXtrrZNz6uoYYJoXnX56",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:41:54Z",
+          "reserve_usd": 3569.91996099159,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 6682.6999187947
+        },
+        {
+          "address": "Etc5KsnrUugyFZTJAQbygNkgPJ214bedckdB2DjYD7EE",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:45:47Z",
+          "reserve_usd": 1201.2171,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1075.271328404
+        },
+        {
+          "address": "E9skqSa6SATxV2s5P6dCWgjVn8226YejiEhjjnWvc42h",
+          "dex": "orca",
+          "created_at": "2026-11-24T02:34:49Z",
+          "reserve_usd": 50.9265,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 280680.707937008
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "BoZEJziCkwUPTxVXr1DS1GmooUkqXvFQYwAbTf5Epump",
+      "symbol": "Lone",
+      "name": "Loneliness",
+      "birth_pool_address": "6MRkDQ61HnY1Q634yfZaDou5yfuwgkseY9swxwmAAhUy",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:43:14Z",
+      "top_pool_address": "GAmFbcS1fCm5Dp5nitNxJst8ggt5q5fGny7qne9c4sNn",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 4.0117,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2.105981888,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "6MRkDQ61HnY1Q634yfZaDou5yfuwgkseY9swxwmAAhUy",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:43:14Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 147.99497594
+        },
+        {
+          "address": "GAmFbcS1fCm5Dp5nitNxJst8ggt5q5fGny7qne9c4sNn",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:44:53Z",
+          "reserve_usd": 4.0117,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2.105981888
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "F5b2mWPPx38x8tm2cwMS2nUCNCvweYGLUZp8h4Fspump",
+      "symbol": "$LSHIBA",
+      "name": "Laughing Shiba",
+      "birth_pool_address": "CZP51UytnKD8qCsNg7Nm5jExa3zQuLFPhajQDrUm3Shm",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:42:30Z",
+      "top_pool_address": "CZP51UytnKD8qCsNg7Nm5jExa3zQuLFPhajQDrUm3Shm",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1283.1022,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1887.748109,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "CZP51UytnKD8qCsNg7Nm5jExa3zQuLFPhajQDrUm3Shm",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:42:30Z",
+          "reserve_usd": 1283.1022,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1887.748109
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Ch5EyDiwMKDREtNwVEjiGJ8ULoqKxEPeeXwrkFAopump",
+      "symbol": "B0M",
+      "name": "Bomba",
+      "birth_pool_address": "66ftnX8eaiPcDHFXECZtRASMjXGbjnyDJ2qgkiZKzeoE",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:41:26Z",
+      "top_pool_address": "66ftnX8eaiPcDHFXECZtRASMjXGbjnyDJ2qgkiZKzeoE",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1315.8515,
+      "h24_volume_usd": 2.0982591119,
+      "h24_tx_count": 2,
+      "fdv_usd": 1661.417793,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "66ftnX8eaiPcDHFXECZtRASMjXGbjnyDJ2qgkiZKzeoE",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:41:26Z",
+          "reserve_usd": 1315.8515,
+          "h24_volume_usd": 2.0982591119,
+          "h24_tx": 2,
+          "fdv_usd": 1661.417793
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "3f95zMwjdLtxSv9JFuwgjwSsjssDNRQEQ7P5TJkZpump",
+      "symbol": "SORANA",
+      "name": "SORANA",
+      "birth_pool_address": "EF8sjcjjGfJTMRHkkVLJEerTccyy6qQZ31b2nKf2t6Y8",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:39:11Z",
+      "top_pool_address": "EF8sjcjjGfJTMRHkkVLJEerTccyy6qQZ31b2nKf2t6Y8",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1486.0411,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2056.628538,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "EF8sjcjjGfJTMRHkkVLJEerTccyy6qQZ31b2nKf2t6Y8",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:39:11Z",
+          "reserve_usd": 1486.0411,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2056.628538
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FNJkDZ2h8wT1EpyYtQvMUU6uUthFbSiHBNcCSMaopump",
+      "symbol": "X-men",
+      "name": "TO ME MY X-MEN",
+      "birth_pool_address": "GmL5KivhXq6bMT5wdRiftLPM5F5NKou8X8GVhorZnMBh",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:37:31Z",
+      "top_pool_address": "GmL5KivhXq6bMT5wdRiftLPM5F5NKou8X8GVhorZnMBh",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1463.7606,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1822.916794,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "GmL5KivhXq6bMT5wdRiftLPM5F5NKou8X8GVhorZnMBh",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:37:31Z",
+          "reserve_usd": 1463.7606,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1822.916794
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Gq2AuvpacDeruqVRCqyZqZJJbDgYDXYDGxWQgWXhpump",
+      "symbol": "Flatulence",
+      "name": "Flatulencecoin",
+      "birth_pool_address": "FRJqUVBJZaWVsbqYiLMzyRMXDcnvRTYusWYQZybi7aaK",
+      "birth_dex": "pumpswap",
+      "birth_created_at": "2026-11-24T01:35:37Z",
+      "top_pool_address": "FRJqUVBJZaWVsbqYiLMzyRMXDcnvRTYusWYQZybi7aaK",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 2837.9143,
+      "h24_volume_usd": 37.4913767393,
+      "h24_tx_count": 17,
+      "fdv_usd": 2583.9295765819,
+      "n_pools": 40,
+      "pools": [
+        {
+          "address": "FRJqUVBJZaWVsbqYiLMzyRMXDcnvRTYusWYQZybi7aaK",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:35:37Z",
+          "reserve_usd": 2837.9143,
+          "h24_volume_usd": 37.4913767393,
+          "h24_tx": 17,
+          "fdv_usd": 2583.9295765819
+        },
+        {
+          "address": "DZoLfS3NRnkFvCbQCcYsZwts7LpKe66yp9FeSmSnquQ7",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:41:16Z",
+          "reserve_usd": 105.9928,
+          "h24_volume_usd": 3.4648081293,
+          "h24_tx": 1,
+          "fdv_usd": 6719.4573314711
+        },
+        {
+          "address": "EJiB8G3yjQjtZuzQBTAvcdyZgFaQhvJ2cGoV8kd3qEaS",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:41:21Z",
+          "reserve_usd": 69.3925,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 14467.7086002413
+        },
+        {
+          "address": "as7zC9btordBjaefqGeqpVP54fF47AWFzReDcdC4KDD",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:42:11Z",
+          "reserve_usd": 255.1149,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 14452.4725377059
+        },
+        {
+          "address": "9bfr5NDzqVaEDeS1iQDw4mVzxZBKSGRnkUER2TmX4iLw",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:42:18Z",
+          "reserve_usd": 102.4633,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 6067.6112350283
+        },
+        {
+          "address": "H6szRYm56c4Rar3aNCPjbHorp3b9gS7PViX1Ku9vuWUv",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:42:25Z",
+          "reserve_usd": 133.9534,
+          "h24_volume_usd": 0.6704143953,
+          "h24_tx": 1,
+          "fdv_usd": 8508.0216572633
+        },
+        {
+          "address": "HZSJi7bqguQUG2ykHMYmGvDyRrNJv1EESSKgkK8JpkEA",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:42:36Z",
+          "reserve_usd": 61.9532,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3671.0264794521
+        },
+        {
+          "address": "8DCSxxudmgRiTqE9iWRN1H7zgPU2ko3jaN1JSUBnMRXr",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:45:57Z",
+          "reserve_usd": 202.7786,
+          "h24_volume_usd": 4.0518699646,
+          "h24_tx": 1,
+          "fdv_usd": 13860.506085475
+        },
+        {
+          "address": "6qS8DP6rY3H4dgLg55GA5F8KdmiFNtXPyufo1QBzGByF",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:46:14Z",
+          "reserve_usd": 56.8367,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3541.6013813759
+        },
+        {
+          "address": "44WoeFyc7N4uoRVfgwTCrbPB4JASMwPMYG7N4UaF22rb",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:47:01Z",
+          "reserve_usd": 94.1796,
+          "h24_volume_usd": 2.7383022508,
+          "h24_tx": 4,
+          "fdv_usd": 5385.0848941586
+        },
+        {
+          "address": "Cvvm5Zg8pimbjTa3t5B3vf1w9EEK6CAYzESDGEjyjXC1",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:56:14Z",
+          "reserve_usd": 576.7703,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 48996.6470212755
+        },
+        {
+          "address": "4KzPBef5RwG6MTmU5eZgMphBE2AFVuAb2n9eSJQLFNy6",
+          "dex": "meteora",
+          "created_at": "2026-11-24T01:57:23Z",
+          "reserve_usd": 101.2122,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 107702.328427506
+        },
+        {
+          "address": "53yYZ24qPiYZyJxCR8YSdEJpkjqaAkTWmKoazJ59gSc2",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:57:56Z",
+          "reserve_usd": 72.5646,
+          "h24_volume_usd": 4.157421602,
+          "h24_tx": 1,
+          "fdv_usd": 6093.6718965468
+        },
+        {
+          "address": "5TwHBpBbGTyVC16SaMWPRRjbQVwCjgM5r31e7qk6QFwX",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:00:03Z",
+          "reserve_usd": 1675.7974,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 168497.548536839
+        },
+        {
+          "address": "DXxeRhRDRrfvrZDWRAZ3kwzx7PKoa9GhfsYYMZ4yQKeC",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:00:58Z",
+          "reserve_usd": 1758.1545,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 162310.388416964
+        },
+        {
+          "address": "Az3nzagfi1Q5np78zwGWkx3xCSPDzUJ4AiYbYYBZGTYU",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:08:36Z",
+          "reserve_usd": 685.3566,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 62696.1923989284
+        },
+        {
+          "address": "t1643Ro7gudsQpJmVjWSMH6z5xSoHxre1RDpyeBhTkz",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:10:41Z",
+          "reserve_usd": 1495.5375,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 142357.553139823
+        },
+        {
+          "address": "8kuj18cGm1ShUpqQLdDbDYGhLJSqwJfHCrBYHXGVfzUM",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:15:43Z",
+          "reserve_usd": 155.3701,
+          "h24_volume_usd": 4.6533448978,
+          "h24_tx": 1,
+          "fdv_usd": 14346.517691147
+        },
+        {
+          "address": "5AUTFW7oW3MN7rhHD3t2rqQVpJrymZoq6C2ZxtzNhYHR",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:33:05Z",
+          "reserve_usd": 157.2257,
+          "h24_volume_usd": 4.7137587108,
+          "h24_tx": 1,
+          "fdv_usd": 14068.6708279119
+        },
+        {
+          "address": "3hRwBuobpF27qvKPevSLe38Xwh77fSt8JgwwkG2TQ4p3",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:33:42Z",
+          "reserve_usd": 1758.7362,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 169437.984804044
+        },
+        {
+          "address": "F5UA1dHsmcxgzJKEAKcwngfDo6Tjuk2QmX5Ei6wPTPgG",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:38:43Z",
+          "reserve_usd": 161.9353,
+          "h24_volume_usd": 4.5784626773,
+          "h24_tx": 1,
+          "fdv_usd": 14477.0768861241
+        },
+        {
+          "address": "7KLRsAkfWL16XE2SUSiuFFFiWLQGdft2G6UANdsfArzH",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:42:26Z",
+          "reserve_usd": 1858.2045,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 183270.7042338
+        },
+        {
+          "address": "6o6GV2qmmBqCm7A3rq3coTiLCwEcCjqUEHSZJE1J5SCb",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:43:08Z",
+          "reserve_usd": 1869.2312,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 207047.996082101
+        },
+        {
+          "address": "3Z8NUrxhXWFYtcXF8xy7KL8tSNTxuyafy8Qjm4KjcSk7",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:44:13Z",
+          "reserve_usd": 532.5063,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 52233.2937174584
+        },
+        {
+          "address": "HQgHWw7eMyFuJDYxKHWbkRHstZCBiU65Z2LGEnCDiKjP",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:50:58Z",
+          "reserve_usd": 1705.8806,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 231603.923681005
+        },
+        {
+          "address": "Eb7XzodvSzd16MGou62bCxTL1KeoEzMUzwxZajEzTNWX",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:52:12Z",
+          "reserve_usd": 1949.7639,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 278121.118240116
+        },
+        {
+          "address": "DadhmVCLDoBFUZN2eEwehVHPAtjopAya5D4fVhfZkWGR",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:56:10Z",
+          "reserve_usd": 1614.6842,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 215927.719251737
+        },
+        {
+          "address": "ELJ2Vw33HBhEMacWPTpb2t9zTau6BG218n8QVGs6J4Fa",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T02:56:34Z",
+          "reserve_usd": 905.5788,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 132050.810317047
+        },
+        {
+          "address": "ECsy6dsZH28SNHhTVReH8k6Wmdo9dTDwLBcjcSsNVMAt",
+          "dex": "meteora",
+          "created_at": "2026-11-24T02:58:38Z",
+          "reserve_usd": 67.1675,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 97513.8960415113
+        },
+        {
+          "address": "4Ro7LvwqV3vcCMqjHacwfEq8Fvay3u2PTvHqgCX4q5zm",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T03:07:48Z",
+          "reserve_usd": 1007.604,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 109653.997415144
+        },
+        {
+          "address": "rbqvJHmvzxEHgah9a3TGmKXJ4WQ6spPLqUEdnZQ54hB",
+          "dex": "orca",
+          "created_at": "2026-11-24T03:13:00Z",
+          "reserve_usd": 86.287,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 141881.206242412
+        },
+        {
+          "address": "ADjdaWCWGFDbmHNZBTMmLbgUo12D5iySUzvmy2Mfvj5v",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T03:19:16Z",
+          "reserve_usd": 1026.383,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 93862.5192919238
+        },
+        {
+          "address": "9XXKMbQyV35FEqJrMfNbnXVZJ1RzNR4ontLFL7GL77gq",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T03:24:34Z",
+          "reserve_usd": 279.4078,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 14406.8077503003
+        },
+        {
+          "address": "Gk5ucfvAbdjum71T7XnMsCBDHSnR3aiiVNB4zCtsUVWR",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T03:32:58Z",
+          "reserve_usd": 1314.9057,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 85686.8365315701
+        },
+        {
+          "address": "FXyor88m2wwC8TqocrMscwj24LkjYBtqxJtZGyUbNbSV",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T04:31:48Z",
+          "reserve_usd": 1377.9168,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 76361.4923069683
+        },
+        {
+          "address": "FbpAiBXSmwaSWgi86dBB3ug1WVxZ7QKVaACfC9c6NNVh",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T04:33:11Z",
+          "reserve_usd": 1499.0323,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 76614.9646044953
+        },
+        {
+          "address": "8T57renZwvqc1Rogk11W3pV9e1f7G6c7ZCM1FEwGGkLs",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T04:57:38Z",
+          "reserve_usd": 1329.6798,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 59648.5415994729
+        },
+        {
+          "address": "EKNzZmauz22ZqRexdVmfTwM6Us2rajY2JugwhQ1mTMt6",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T05:50:35Z",
+          "reserve_usd": 175.5545,
+          "h24_volume_usd": 0.3879114506,
+          "h24_tx": 1,
+          "fdv_usd": 6888.6801017313
+        },
+        {
+          "address": "93TjY8MvBsnXVNbXS3abFy4DuSNn1HVFKYaWq1aysaX6",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T05:53:56Z",
+          "reserve_usd": 1395.5193,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 56615.9057797456
+        },
+        {
+          "address": "3Vve21TZTvJVVdtjNsR75KxdzM1gBThsL8bEYCqjAwN6",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T07:35:47Z",
+          "reserve_usd": 2055.775,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 108121.996053217
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4qZK7TDM2RbCJwFDxUMmu7kkVoWShHq8AenfkwYXpump",
+      "symbol": "GOTF",
+      "name": "GOTF",
+      "birth_pool_address": "9mnLZENfV3Ci4cmN99LwNx489j2catoALuKzFDRQ4zQr",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:34:40Z",
+      "top_pool_address": "9mnLZENfV3Ci4cmN99LwNx489j2catoALuKzFDRQ4zQr",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1754.6901,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2304.277041,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "9mnLZENfV3Ci4cmN99LwNx489j2catoALuKzFDRQ4zQr",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:34:40Z",
+          "reserve_usd": 1754.6901,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2304.277041
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "EKrj3oCDvTPRSjpQ1kjEjRampEBN3ffaX795gVt7pump",
+      "symbol": "GTA 6 Coin",
+      "name": "GTA6",
+      "birth_pool_address": "DXSHZ7NHpfGoZtgT5Jr1YL3V6xrEAnyanKhYs2YrHbAx",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:30:16Z",
+      "top_pool_address": "BQWy3PUneQTy9M6bR61SoTbRDajuPktNerHq4i2ocD2H",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1156.1257,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1315.4659459711,
+      "n_pools": 3,
+      "pools": [
+        {
+          "address": "DXSHZ7NHpfGoZtgT5Jr1YL3V6xrEAnyanKhYs2YrHbAx",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:30:16Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 14658.3484544334
+        },
+        {
+          "address": "BQWy3PUneQTy9M6bR61SoTbRDajuPktNerHq4i2ocD2H",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:34:03Z",
+          "reserve_usd": 1156.1257,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1315.4659459711
+        },
+        {
+          "address": "A9GGmoTPCbGttgyLW1Qp6LhByuqNE15uiFnHVLzypxPH",
+          "dex": "orca",
+          "created_at": "2026-11-24T02:23:58Z",
+          "reserve_usd": 63.1562,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 482840.460661655
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "EmmgEapfsxKkteEspTB5LRvG3Cg2jytZ7C9VaFpSpump",
+      "symbol": "GTABULL",
+      "name": "GTA BULL",
+      "birth_pool_address": "iqNjcJZoddqkBvmB23ZbMfo7rJXTLyHziy4VaG8TiCE",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:30:34Z",
+      "top_pool_address": "iqNjcJZoddqkBvmB23ZbMfo7rJXTLyHziy4VaG8TiCE",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 19.0804173180262,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 357.9625746,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "iqNjcJZoddqkBvmB23ZbMfo7rJXTLyHziy4VaG8TiCE",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:30:34Z",
+          "reserve_usd": 19.0804173180262,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 357.9625746
+        },
+        {
+          "address": "G6twTyrY5YnG3j8wkw2jJuS3xu7CPvXzPqWmDtyGMwAL",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:33:22Z",
+          "reserve_usd": 4.7588,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2.538776916
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "CgJPyuL7FjoKbzzhvh7EFbsY4rmzRsGp62gZUnHCREST",
+      "symbol": "CREST",
+      "name": "CREST",
+      "birth_pool_address": "5HTePTKL1D5Ugw2Q71g3rLVEDi619PGB1ywMAr8M5R28",
+      "birth_dex": "meteora-dbc",
+      "birth_created_at": "2026-11-24T01:31:41Z",
+      "top_pool_address": "5HTePTKL1D5Ugw2Q71g3rLVEDi619PGB1ywMAr8M5R28",
+      "top_pool_dex": "meteora-dbc",
+      "reserve_usd": 1564.7764,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1895.940933,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "5HTePTKL1D5Ugw2Q71g3rLVEDi619PGB1ywMAr8M5R28",
+          "dex": "meteora-dbc",
+          "created_at": "2026-11-24T01:31:41Z",
+          "reserve_usd": 1564.7764,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1895.940933
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "8EnREuss1Bd6dQuQtaZKmPTx79kHADgYmFYrmuNzpump",
+      "symbol": "STAKEPAYS",
+      "name": "STAKEPAYS",
+      "birth_pool_address": "2zMxbqepwNMzeFELzbwpshnK2Ace1PY78uHBvfbaS8MQ",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:27:38Z",
+      "top_pool_address": "2zMxbqepwNMzeFELzbwpshnK2Ace1PY78uHBvfbaS8MQ",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2391.6913,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3134.583516,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "2zMxbqepwNMzeFELzbwpshnK2Ace1PY78uHBvfbaS8MQ",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:27:38Z",
+          "reserve_usd": 2391.6913,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3134.583516
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "EZmiwDBABPHLRunkGjgZsfDqE381JsfaeoNja63Ypump",
+      "symbol": "Trump",
+      "name": "Trump The Saviour",
+      "birth_pool_address": "FyooCAngcMQuauaY9SbR36zbggrUbANgiH1y3NJee4i2",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:27:07Z",
+      "top_pool_address": "FyooCAngcMQuauaY9SbR36zbggrUbANgiH1y3NJee4i2",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2459.4335,
+      "h24_volume_usd": 298.6277627895,
+      "h24_tx_count": 2,
+      "fdv_usd": 3298.014324,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "FyooCAngcMQuauaY9SbR36zbggrUbANgiH1y3NJee4i2",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:27:07Z",
+          "reserve_usd": 2459.4335,
+          "h24_volume_usd": 298.6277627895,
+          "h24_tx": 2,
+          "fdv_usd": 3298.014324
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Gzqti6e4Dfh8A73qMkg8Yy3s7gVaTC47EQQTiqBzpump",
+      "symbol": "Ken",
+      "name": "Kencoin",
+      "birth_pool_address": "6Foa1LVpx33B2PtsQ3j72DoUrLJb2A2oBeoeZUEDdPwp",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:25:15Z",
+      "top_pool_address": "6Foa1LVpx33B2PtsQ3j72DoUrLJb2A2oBeoeZUEDdPwp",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2515.0271,
+      "h24_volume_usd": 297.2166636679,
+      "h24_tx_count": 2,
+      "fdv_usd": 3322.997488,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "6Foa1LVpx33B2PtsQ3j72DoUrLJb2A2oBeoeZUEDdPwp",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:25:15Z",
+          "reserve_usd": 2515.0271,
+          "h24_volume_usd": 297.2166636679,
+          "h24_tx": 2,
+          "fdv_usd": 3322.997488
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "8JoXyjkwHLmEJZdTHqfz4qxVqHgzLCrDAt53H1K82W1N",
+      "symbol": "NEKO",
+      "name": "NekoCoin",
+      "birth_pool_address": "9Ldwj1ohDXX5XtTuVFVZsHjZBBwNHeD1bGRmfeJ32isN",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:21:55Z",
+      "top_pool_address": "9Ldwj1ohDXX5XtTuVFVZsHjZBBwNHeD1bGRmfeJ32isN",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 5891.37427363514,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 25147.8681659348,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "9Ldwj1ohDXX5XtTuVFVZsHjZBBwNHeD1bGRmfeJ32isN",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:21:55Z",
+          "reserve_usd": 5891.37427363514,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 25147.8681659348
+        },
+        {
+          "address": "AJRGiZ728XMMk7aeVpHhdL54asnCbNbXN3wUFZt6VMYU",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:23:57Z",
+          "reserve_usd": 1428.4196,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1394.6576846735
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "mr6be2PPqRKHeipq7VzTSmBuixAPXfkzdUoXi3Wpump",
+      "symbol": "GINNAN",
+      "name": "Ginnancoin",
+      "birth_pool_address": "5tbWkJD4gvGX2zcyBmrPBvLFqGXF5Gwdqu6SGZ2BZLTt",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:23:41Z",
+      "top_pool_address": "5tbWkJD4gvGX2zcyBmrPBvLFqGXF5Gwdqu6SGZ2BZLTt",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1459.2548,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2166.730308,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "5tbWkJD4gvGX2zcyBmrPBvLFqGXF5Gwdqu6SGZ2BZLTt",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:23:41Z",
+          "reserve_usd": 1459.2548,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2166.730308
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "8EavPGzcwQwHSoLKKeXpZQCVMftP2UKDHSgazYz4pump",
+      "symbol": "NEKO",
+      "name": "NekoCoin",
+      "birth_pool_address": "Enw2oim1Cjos8Jg6FtmwT3cCQZEZVwSz8BWxtsTPQepF",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:22:30Z",
+      "top_pool_address": "Enw2oim1Cjos8Jg6FtmwT3cCQZEZVwSz8BWxtsTPQepF",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 3340.5784,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 4532.461481,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "Enw2oim1Cjos8Jg6FtmwT3cCQZEZVwSz8BWxtsTPQepF",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:22:30Z",
+          "reserve_usd": 3340.5784,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 4532.461481
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "9XZD6ELT1ys55CTNzjWvphV1dUgaGDq1tp8pAePNpump",
+      "symbol": "RIZZGIVING",
+      "name": "RIZZGIVING",
+      "birth_pool_address": "D1XrvQcirqA6HAvqSbh3rQ1uESnkGaGMoPETNnSCNXJZ",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:22:12Z",
+      "top_pool_address": "D1XrvQcirqA6HAvqSbh3rQ1uESnkGaGMoPETNnSCNXJZ",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1539.0694,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2121.782451,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "D1XrvQcirqA6HAvqSbh3rQ1uESnkGaGMoPETNnSCNXJZ",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:22:12Z",
+          "reserve_usd": 1539.0694,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2121.782451
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "G8PuYX8DZiyA86kyzy83LNdphk5xpDwxtAxv9pHcpump",
+      "symbol": "OCONNOR",
+      "name": "oliveroconnors",
+      "birth_pool_address": "7Bhk7hRsDuLdBMCL3RhWnPNuBE2bVQC675rsEJTC6C5A",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:18:35Z",
+      "top_pool_address": "7Bhk7hRsDuLdBMCL3RhWnPNuBE2bVQC675rsEJTC6C5A",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1311.7573,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1628.575419,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "7Bhk7hRsDuLdBMCL3RhWnPNuBE2bVQC675rsEJTC6C5A",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:18:35Z",
+          "reserve_usd": 1311.7573,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1628.575419
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Xda6wmu3eLeeY2Ta6ge3WdQwpxSe1fsTKbay9Dopump",
+      "symbol": "USAR",
+      "name": "United States Asset Reserve",
+      "birth_pool_address": "6ehFM53MuxcNzWwkHQaU5TS21m4CPPtRWu5HxLhUd3B4",
+      "birth_dex": "pumpswap",
+      "birth_created_at": "2026-11-24T01:16:59Z",
+      "top_pool_address": "6ehFM53MuxcNzWwkHQaU5TS21m4CPPtRWu5HxLhUd3B4",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1062.3298,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1095.9902223626,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "6ehFM53MuxcNzWwkHQaU5TS21m4CPPtRWu5HxLhUd3B4",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:16:59Z",
+          "reserve_usd": 1062.3298,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1095.9902223626
+        },
+        {
+          "address": "91Qi2bw3GNAHYuv1fs23maLPdsuWEuMcxYdh8g7Y7BJv",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:16:59Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 7747.1086012298
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "8awz9CYsV5JsGfjdbkTmU4i38fRNPbvqdbFjdCzvpump",
+      "symbol": "Loan",
+      "name": "Loan Protocol",
+      "birth_pool_address": "7FNiWzNVMNDyJz7ysMNrWAS9nrGS6ZCrib341uZQVFuM",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:15:00Z",
+      "top_pool_address": "7FNiWzNVMNDyJz7ysMNrWAS9nrGS6ZCrib341uZQVFuM",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1425.7737,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1679.401937,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "7FNiWzNVMNDyJz7ysMNrWAS9nrGS6ZCrib341uZQVFuM",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:15:00Z",
+          "reserve_usd": 1425.7737,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1679.401937
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "9kSQzR6aTEkvzcrNH7uHxMRHNjwPWfXzkP3bhZGfpump",
+      "symbol": "紅楓",
+      "name": "Hongfeng",
+      "birth_pool_address": "Hp4krF8jvmxFv3WjUdqZkH8MAF4mCfEthcoPAsdbJo7j",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:14:18Z",
+      "top_pool_address": "Hp4krF8jvmxFv3WjUdqZkH8MAF4mCfEthcoPAsdbJo7j",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1680.9595,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2327.662346,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "Hp4krF8jvmxFv3WjUdqZkH8MAF4mCfEthcoPAsdbJo7j",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:14:18Z",
+          "reserve_usd": 1680.9595,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2327.662346
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Fj5sf1jrJfZt9NrRR4yjzqMKDZxC6F3F7o3FMn8pump",
+      "symbol": "U0DF",
+      "name": "U0DF",
+      "birth_pool_address": "GJkPDPpaNThX9NyTZHW5t7JG3pJsEBhx7uesMHrCDcQA",
+      "birth_dex": "pumpswap",
+      "birth_created_at": "2026-11-24T01:11:51Z",
+      "top_pool_address": "GJkPDPpaNThX9NyTZHW5t7JG3pJsEBhx7uesMHrCDcQA",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1296.4934,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1253.208866421,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "GJkPDPpaNThX9NyTZHW5t7JG3pJsEBhx7uesMHrCDcQA",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:11:51Z",
+          "reserve_usd": 1296.4934,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1253.208866421
+        },
+        {
+          "address": "pkV4CSRbvuLRqRmkBoEvyAWf4r9H1YrXnuqKYMNfRrz",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:11:51Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 7771.0642977209
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump",
+      "symbol": "CHIBI",
+      "name": "Chibi Neko",
+      "birth_pool_address": "4XCzLYTFaPCrZyo9wqtgu2gARV6kePiRqqFuh92JWDzc",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:05:31Z",
+      "top_pool_address": "2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 2473.6495,
+      "h24_volume_usd": 20.50484647,
+      "h24_tx_count": 4,
+      "fdv_usd": 2331.617558,
+      "n_pools": 10,
+      "pools": [
+        {
+          "address": "4XCzLYTFaPCrZyo9wqtgu2gARV6kePiRqqFuh92JWDzc",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:05:31Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 28480.20749
+        },
+        {
+          "address": "2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:11:11Z",
+          "reserve_usd": 2473.6495,
+          "h24_volume_usd": 20.50484647,
+          "h24_tx": 4,
+          "fdv_usd": 2331.617558
+        },
+        {
+          "address": "5Laa2D2HeN6fHCMMXMWkoBiarWqtDCZdpD9mKnecQtki",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:13:50Z",
+          "reserve_usd": 966.2997,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 72086.4166899999
+        },
+        {
+          "address": "CvL3m2xUXpwbBhFJJtzFCxjjAqq3sRzySsbYVGUc2C5C",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:15:13Z",
+          "reserve_usd": 961.8394,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 71089.5161299999
+        },
+        {
+          "address": "DQYTZb2As1ayj8Nv6ixcYmNTQbCWCyvXn8J2QhMdA33C",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:22:48Z",
+          "reserve_usd": 273.3814,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 20300.13691
+        },
+        {
+          "address": "783zCyMy9NUhdsPvV3e6vyP6ciyBMn7o8pubyCHhWKn7",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:25:48Z",
+          "reserve_usd": 1053.779,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 111797.3209
+        },
+        {
+          "address": "85fhdE3TDiMaGgGpLLa5su6KqjUC81isZaeSyJFrP1FJ",
+          "dex": "meteora",
+          "created_at": "2026-11-24T01:26:51Z",
+          "reserve_usd": 70.4187,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 46811.50578
+        },
+        {
+          "address": "7AAY6LSunieUjb1mgiATBSkj4P4GRhRgQLwGpBfz9kwm",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:30:24Z",
+          "reserve_usd": 851.701,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 115547.2209
+        },
+        {
+          "address": "AhzvMG9dVN9QRUpTr4qH4ifxDy7J3cHQ3aFRmCyYVoKY",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:44:32Z",
+          "reserve_usd": 756.7662,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 78296.0623099999
+        },
+        {
+          "address": "8xJHCMBQrVVxiZSKUxopc8G6Qw5f1pa6t7auaVAPU4ts",
+          "dex": "meteora",
+          "created_at": "2026-11-24T04:13:35Z",
+          "reserve_usd": 180.1933,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 35414.92204
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "7BPPWYUepdzWvQdfb18ca9juKixosHrfatjD3nGVpump",
+      "symbol": "Najin",
+      "name": "The Last White Rhino",
+      "birth_pool_address": "5qv2krDwHJ9phumfhewcyFfnDAfc51LoUETSekvFKrhx",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:10:53Z",
+      "top_pool_address": "5qv2krDwHJ9phumfhewcyFfnDAfc51LoUETSekvFKrhx",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1549.8696,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2051.802727,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "5qv2krDwHJ9phumfhewcyFfnDAfc51LoUETSekvFKrhx",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:10:53Z",
+          "reserve_usd": 1549.8696,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2051.802727
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "36AycKSXcgDeKMhqqh5wRwP7a17A5Sy73gzFBeuUpump",
+      "symbol": "Noah",
+      "name": "Noah Tweedale",
+      "birth_pool_address": "J9aYaHHqvu6wuwn7r64amkavBpKnLJdMBreYpTsPy7tn",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:10:16Z",
+      "top_pool_address": "J9aYaHHqvu6wuwn7r64amkavBpKnLJdMBreYpTsPy7tn",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 9278.71478753462,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 35630.0763549958,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "J9aYaHHqvu6wuwn7r64amkavBpKnLJdMBreYpTsPy7tn",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:10:16Z",
+          "reserve_usd": 9278.71478753462,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 35630.0763549958
+        },
+        {
+          "address": "G3iXHLCUEaaz49nxfyognW2oiGtgvMXXXFt8gDV9HB1q",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:10:30Z",
+          "reserve_usd": 3002.1942,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3142.8488620595
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "EfFcE3Cst9RXAt5Rh7ZESCPv9uf1tkbqdWYBJfCpump",
+      "symbol": "KIMCHIMAS",
+      "name": "Kimchimas",
+      "birth_pool_address": "3LE5PFRGKmcxWiZHJAuvy8E3XLWF5CjfjRnosx3BHqY4",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:07:17Z",
+      "top_pool_address": "3LE5PFRGKmcxWiZHJAuvy8E3XLWF5CjfjRnosx3BHqY4",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1643.7353,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2036.614467,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "3LE5PFRGKmcxWiZHJAuvy8E3XLWF5CjfjRnosx3BHqY4",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:07:17Z",
+          "reserve_usd": 1643.7353,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2036.614467
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "2898pi7Q5H6nnchs24k1mecL3ERR6VhLDVuNrhwVpump",
+      "symbol": "KIMCHIMAS",
+      "name": "Kimchimas",
+      "birth_pool_address": "6hacp6tgkVCSw3zNk2KdApesqDowoP8oSPu2A76idLra",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:06:44Z",
+      "top_pool_address": "6hacp6tgkVCSw3zNk2KdApesqDowoP8oSPu2A76idLra",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1714.7735,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2120.886418,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "6hacp6tgkVCSw3zNk2KdApesqDowoP8oSPu2A76idLra",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:06:44Z",
+          "reserve_usd": 1714.7735,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2120.886418
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "gzYHA8qjtFd76w58fEyn7knMdhedzdQuzmmAruwpump",
+      "symbol": "STACK",
+      "name": "stack.paper",
+      "birth_pool_address": "DJVmzyfaxQJJsGc4QqzLks8QkY7hYdomMPzWbn7JPSVc",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:00:03Z",
+      "top_pool_address": "AN8Ey6yjSH788jmfjFYBNp74STyvjtfJLNiBdbpaVdPF",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1490.3654,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1372.706067,
+      "n_pools": 5,
+      "pools": [
+        {
+          "address": "DJVmzyfaxQJJsGc4QqzLks8QkY7hYdomMPzWbn7JPSVc",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:00:03Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 24292.74814
+        },
+        {
+          "address": "AN8Ey6yjSH788jmfjFYBNp74STyvjtfJLNiBdbpaVdPF",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:05:24Z",
+          "reserve_usd": 1490.3654,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1372.706067
+        },
+        {
+          "address": "2La5TFuPXyXDE9fMPMmXpdSATJTm3xKDK87qYygX57Wc",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:23:17Z",
+          "reserve_usd": 185.2076,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 11058.6815
+        },
+        {
+          "address": "5F6kCxBCTMgHJfzugE9mVQYQ7MT5Br7yTaL45cm4ZtiJ",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:24:19Z",
+          "reserve_usd": 115.1359,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 10615.77287
+        },
+        {
+          "address": "AoujmirFMuAZaSxSRnaBA2Ev7aAchxuzYQNxtBSPxU2y",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:41:25Z",
+          "reserve_usd": 43.4899,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 4821.007903
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "J6X65iLq1hPtRyzh7jpdBn1mfThEzXX34suuhMuBpump",
+      "symbol": "GIGELON",
+      "name": "GIGA ELON",
+      "birth_pool_address": "9mtwEz6UxLeZ3SjXYen2JtDSrnAmi5w4S5MHXAu6hGj5",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:05:15Z",
+      "top_pool_address": "9mtwEz6UxLeZ3SjXYen2JtDSrnAmi5w4S5MHXAu6hGj5",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2081.3296,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3182.902627,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "9mtwEz6UxLeZ3SjXYen2JtDSrnAmi5w4S5MHXAu6hGj5",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:05:15Z",
+          "reserve_usd": 2081.3296,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3182.902627
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "H2J28RBqFqgv4DkxWmKyj8QTimWnPjbYwhzGXy4Apump",
+      "symbol": "Tiktok",
+      "name": "TikTokRevival",
+      "birth_pool_address": "AEEXECexy5mUui35hoVdTv2Yka49yNM6d7TeDgNHUDAd",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:05:08Z",
+      "top_pool_address": "AEEXECexy5mUui35hoVdTv2Yka49yNM6d7TeDgNHUDAd",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1431.8462,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2008.549253,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "AEEXECexy5mUui35hoVdTv2Yka49yNM6d7TeDgNHUDAd",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:05:08Z",
+          "reserve_usd": 1431.8462,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2008.549253
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "DB5Xu5vgei6YYGjqT3haPdvtWBUiaQ5BAGTNyfUApump",
+      "symbol": "FATU",
+      "name": "Fatu The Rhino",
+      "birth_pool_address": "7Rebs3xEhRJScoWKmHnAUhwnJ1zCosfpa7UQGCkA1ddK",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:04:49Z",
+      "top_pool_address": "7Rebs3xEhRJScoWKmHnAUhwnJ1zCosfpa7UQGCkA1ddK",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1261.88,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2022.169692,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "7Rebs3xEhRJScoWKmHnAUhwnJ1zCosfpa7UQGCkA1ddK",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:04:49Z",
+          "reserve_usd": 1261.88,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2022.169692
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "zv7Vq5CmbiTLaQPcFmrh8gDH49a2twW4X9Ti7Wwpump",
+      "symbol": "P ≠ NP",
+      "name": "The Big Question",
+      "birth_pool_address": "5VNp9xU3iYXy5dEmBAKgXV4xxkJwsa4Enz9AjcmKjqQj",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:03:47Z",
+      "top_pool_address": "5VNp9xU3iYXy5dEmBAKgXV4xxkJwsa4Enz9AjcmKjqQj",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1316.3886,
+      "h24_volume_usd": 375.0966086323,
+      "h24_tx_count": 7,
+      "fdv_usd": 1743.917099,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "5VNp9xU3iYXy5dEmBAKgXV4xxkJwsa4Enz9AjcmKjqQj",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:03:47Z",
+          "reserve_usd": 1316.3886,
+          "h24_volume_usd": 375.0966086323,
+          "h24_tx": 7,
+          "fdv_usd": 1743.917099
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "GEC295aHB34qkhSR9sK9SzN36wZeyLiMQUCxS5Dhpump",
+      "symbol": "Nae",
+      "name": "なえ",
+      "birth_pool_address": "6A3EFgwYZdQxTzTJew2NKx1cEW3vFkzjFW1SUYFvgE6r",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:03:08Z",
+      "top_pool_address": "6A3EFgwYZdQxTzTJew2NKx1cEW3vFkzjFW1SUYFvgE6r",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1277.8357,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1974.203219,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "6A3EFgwYZdQxTzTJew2NKx1cEW3vFkzjFW1SUYFvgE6r",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:03:08Z",
+          "reserve_usd": 1277.8357,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1974.203219
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "CiAsHm6iYRs7jxpXQReV7TermCpFfxXReReqmbkapump",
+      "symbol": "HUZZ",
+      "name": "HuzzHamsterCoin",
+      "birth_pool_address": "6ayhNz56hvjVKr4oo8wJgPNahSprh92Vh9aHfyBpeJr3",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:58:56Z",
+      "top_pool_address": "6ayhNz56hvjVKr4oo8wJgPNahSprh92Vh9aHfyBpeJr3",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 547.550290708628,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 954.0415936,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "6ayhNz56hvjVKr4oo8wJgPNahSprh92Vh9aHfyBpeJr3",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:58:56Z",
+          "reserve_usd": 547.550290708628,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 954.0415936
+        },
+        {
+          "address": "aVaNGPsj2btnsziZSWi5h1FYvmucEF7EWcce1pax947",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:02:08Z",
+          "reserve_usd": 14.761,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 8.092398688
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "xhsx9H3TVxgffxMuwz6i16pV3LniGrKDJ7913Zwpump",
+      "symbol": "Chinensis",
+      "name": "The Pink Dolphin",
+      "birth_pool_address": "2v9sYtzMKEZ61bGNAVE6aTBVh6N8nbRjbVC9wvURzrcY",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:59:30Z",
+      "top_pool_address": "2dpVXsJU9Ys46pUeYDDLpGbwdrimxnLsPiso1yL1HKmQ",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1223.4944,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1205.4853411498,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "2v9sYtzMKEZ61bGNAVE6aTBVh6N8nbRjbVC9wvURzrcY",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:59:30Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 27409.9844574027
+        },
+        {
+          "address": "2dpVXsJU9Ys46pUeYDDLpGbwdrimxnLsPiso1yL1HKmQ",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:01:01Z",
+          "reserve_usd": 1223.4944,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1205.4853411498
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "6bjxDNagfqiyXPdRbqCWL9NDNNqkRNUavknH8Bk6pump",
+      "symbol": "star",
+      "name": "star",
+      "birth_pool_address": "9GNdM3JSKTMDjekBJFLZjf4SH4XrCCBao8GKpTnF2yYV",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:54:15Z",
+      "top_pool_address": "9e1WU2uoUWt2deXDhSKNYAGsmTe8cWpV7CVZkggijfjP",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 4.604,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3.822196938,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "9GNdM3JSKTMDjekBJFLZjf4SH4XrCCBao8GKpTnF2yYV",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:54:15Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 161.06407452
+        },
+        {
+          "address": "9e1WU2uoUWt2deXDhSKNYAGsmTe8cWpV7CVZkggijfjP",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T01:00:51Z",
+          "reserve_usd": 4.604,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3.822196938
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Bs2A1oPPiYt3dBo7TmLFfw3FRjN8ithXbAQzwWoFpump",
+      "symbol": "FiFi",
+      "name": "Fiona The Hippo",
+      "birth_pool_address": "C1e3jPUufiKY72SLj6qSzouHAUqYnGkLLwZKGatQdRx3",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T01:00:32Z",
+      "top_pool_address": "C1e3jPUufiKY72SLj6qSzouHAUqYnGkLLwZKGatQdRx3",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1368.031,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1705.290425,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "C1e3jPUufiKY72SLj6qSzouHAUqYnGkLLwZKGatQdRx3",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T01:00:32Z",
+          "reserve_usd": 1368.031,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1705.290425
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "315SYL4SHt97oKWBTeBbH74cE62ZEn8bw1FjkKaBRs4m",
+      "symbol": "WASB",
+      "name": "We Are So Back",
+      "birth_pool_address": "3xAJxtPNextxc86YW7xQLguyfNmNWH7BQr9u63udc4Do",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:57:19Z",
+      "top_pool_address": "3xAJxtPNextxc86YW7xQLguyfNmNWH7BQr9u63udc4Do",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2000.8557,
+      "h24_volume_usd": 3416.2025532988,
+      "h24_tx_count": 36,
+      "fdv_usd": 2545.401517,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "3xAJxtPNextxc86YW7xQLguyfNmNWH7BQr9u63udc4Do",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:57:19Z",
+          "reserve_usd": 2000.8557,
+          "h24_volume_usd": 3416.2025532988,
+          "h24_tx": 36,
+          "fdv_usd": 2545.401517
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "2Sy3ocE9DW5h7GPMumFTMa8Hkdy23CbgPi5kV3tZpump",
+      "symbol": "Rockstar",
+      "name": "Rockstar Games",
+      "birth_pool_address": "5nFZAWHzzJHmqWjHeafWpaNhGD78mm79SY68ZNQ5P2cH",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:04:39Z",
+      "top_pool_address": "7Cke1sWgBJ5VJGzXBMSqpu8CfppjxCXo7RHz6dmRWTiY",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1126.8813,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1419.618885,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "5nFZAWHzzJHmqWjHeafWpaNhGD78mm79SY68ZNQ5P2cH",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:04:39Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 8202.660305
+        },
+        {
+          "address": "7Cke1sWgBJ5VJGzXBMSqpu8CfppjxCXo7RHz6dmRWTiY",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:56:46Z",
+          "reserve_usd": 1126.8813,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1419.618885
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "gcADWempqZBySdgS6RDR2aR4z37Q98bu5RRqL55pump",
+      "symbol": "USPR",
+      "name": "USPR",
+      "birth_pool_address": "2y2pRVBpdXoUuoq521DR8oB3DTRcVbb1gcXHo5BEcHjb",
+      "birth_dex": "pumpswap",
+      "birth_created_at": "2026-11-24T00:56:10Z",
+      "top_pool_address": "2y2pRVBpdXoUuoq521DR8oB3DTRcVbb1gcXHo5BEcHjb",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1404.3436,
+      "h24_volume_usd": 0.1604707485,
+      "h24_tx_count": 1,
+      "fdv_usd": 1304.9077368248,
+      "n_pools": 8,
+      "pools": [
+        {
+          "address": "2y2pRVBpdXoUuoq521DR8oB3DTRcVbb1gcXHo5BEcHjb",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:56:10Z",
+          "reserve_usd": 1404.3436,
+          "h24_volume_usd": 0.1604707485,
+          "h24_tx": 1,
+          "fdv_usd": 1304.9077368248
+        },
+        {
+          "address": "7yikhPgGzdtwYKTapBQok5EbHv3JF6wKGH7nvXbfu6a4",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:56:10Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 7730.4342238378
+        },
+        {
+          "address": "4pqtKFPMnG9wvNCHNUSHFaFVLjXjMeCtTQBn5uNvfqmf",
+          "dex": "pump-fun",
+          "created_at": "2026-11-26T13:51:29Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1427.525606869
+        },
+        {
+          "address": "GHKZFNQyJS6H4ZM8qVovsBJBZaq8N23fkQHkCYF4r9Vn",
+          "dex": "pump-fun",
+          "created_at": "2026-11-26T14:29:23Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1536.1279391397
+        },
+        {
+          "address": "3wdMzTafPwMnJdCuXMA8MUwHhRJPsVy6XyRkVdLREgVk",
+          "dex": "pump-fun",
+          "created_at": "2026-11-26T14:29:57Z",
+          "reserve_usd": 0.0072,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1578.2587903387
+        },
+        {
+          "address": "2APBxYa5pydStFwKnivHFy8bUsnW5puzS68AwWb8u7rz",
+          "dex": "pump-fun",
+          "created_at": "2026-11-26T14:30:21Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1543.1029880737
+        },
+        {
+          "address": "HXtPBeUVuzP8GBobjc93yRECHiCNbsQdGbaXaH41Qgb4",
+          "dex": "pump-fun",
+          "created_at": "2026-11-26T14:30:37Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1372920871.37172
+        },
+        {
+          "address": "Hw1aqB12g5iq5gpDJdhfBgzMYPHpykQxQnfZAEoPgKXh",
+          "dex": "pump-fun",
+          "created_at": "2026-11-26T14:31:03Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1541.4721264273
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "3Vs4Aauc13boiy4xpHEQPZGVd7jEjT8WFUUWjfagpump",
+      "symbol": "POS",
+      "name": "Lazy POS",
+      "birth_pool_address": "85qBE1naqmTZgmfNLMPydVYHQBZ3MpXdFwfX7FqB3KQK",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:53:37Z",
+      "top_pool_address": "85qBE1naqmTZgmfNLMPydVYHQBZ3MpXdFwfX7FqB3KQK",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1339.7764,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1601.79616,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "85qBE1naqmTZgmfNLMPydVYHQBZ3MpXdFwfX7FqB3KQK",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:53:37Z",
+          "reserve_usd": 1339.7764,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1601.79616
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "8y2BVFdZx7SUKcMeH1N7231TKkzsWmRQUMBrd42Ghpos",
+      "symbol": "PAINTPAD",
+      "name": "Paint Pad NFT",
+      "birth_pool_address": "Ai35WAbZSQnhUmDtWQ5MXGAKQF7kpseuuErbhej7HndM",
+      "birth_dex": "meteora-dbc",
+      "birth_created_at": "2026-11-24T00:52:48Z",
+      "top_pool_address": "Ai35WAbZSQnhUmDtWQ5MXGAKQF7kpseuuErbhej7HndM",
+      "top_pool_dex": "meteora-dbc",
+      "reserve_usd": 2404.7295,
+      "h24_volume_usd": 35.3769629474,
+      "h24_tx_count": 21,
+      "fdv_usd": 2638.814104,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "Ai35WAbZSQnhUmDtWQ5MXGAKQF7kpseuuErbhej7HndM",
+          "dex": "meteora-dbc",
+          "created_at": "2026-11-24T00:52:48Z",
+          "reserve_usd": 2404.7295,
+          "h24_volume_usd": 35.3769629474,
+          "h24_tx": 21,
+          "fdv_usd": 2638.814104
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "DwmcVvfujspio7tetAFqKRyHi5XpKFmLV7nD258Npump",
+      "symbol": "GOGA",
+      "name": "Dogacoin",
+      "birth_pool_address": "GE7ivFmrCxA14YsGtywGFA7BtGBGaotWWCSqXgKYVEHn",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:50:26Z",
+      "top_pool_address": "GE7ivFmrCxA14YsGtywGFA7BtGBGaotWWCSqXgKYVEHn",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1585.3635,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2019.967888,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "GE7ivFmrCxA14YsGtywGFA7BtGBGaotWWCSqXgKYVEHn",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:50:26Z",
+          "reserve_usd": 1585.3635,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2019.967888
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4jNnG2wsD37gP9Ys2gUS9Qb5eyHsKYnzEPGEKFnXpump",
+      "symbol": "Cathie",
+      "name": "Cathie Wood",
+      "birth_pool_address": "C55HWJDUb8Qj3U1NHYHaaWaGbEnLRYMSRFUQjqQR1Mt4",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:47:22Z",
+      "top_pool_address": "C55HWJDUb8Qj3U1NHYHaaWaGbEnLRYMSRFUQjqQR1Mt4",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 6106.72909249048,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 28350.9898909022,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "C55HWJDUb8Qj3U1NHYHaaWaGbEnLRYMSRFUQjqQR1Mt4",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:47:22Z",
+          "reserve_usd": 6106.72909249048,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 28350.9898909022
+        },
+        {
+          "address": "AWWcYtvHkKtxBfr6n7nVEkpz4bCQPvaMx2uv7T4DVxBB",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:49:25Z",
+          "reserve_usd": 1539.2266,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1438.9616431268
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "87vnNARhsN93xhQriYMjEtUCPTKL6wMTmeu45jzipump",
+      "symbol": "outsider",
+      "name": "outsider in an insider's world",
+      "birth_pool_address": "4ZZJk2zA97fAmToidyWDpGPfmmiTYXhgQPQuCAV2CXs3",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:48:30Z",
+      "top_pool_address": "4ZZJk2zA97fAmToidyWDpGPfmmiTYXhgQPQuCAV2CXs3",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1277.7894,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2023.7663371908,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "4ZZJk2zA97fAmToidyWDpGPfmmiTYXhgQPQuCAV2CXs3",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:48:30Z",
+          "reserve_usd": 1277.7894,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2023.7663371908
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "HrnwBHkYyiy9s5x68kNWF85HyPGiskvyA4Rzho4spump",
+      "symbol": "Goat",
+      "name": "Goatcoin",
+      "birth_pool_address": "82j41p96o3gx2zXYES8QgVetzW9RAbLVrMTFUXP3dRY3",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:46:48Z",
+      "top_pool_address": "82j41p96o3gx2zXYES8QgVetzW9RAbLVrMTFUXP3dRY3",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2491.9372,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3263.303834,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "82j41p96o3gx2zXYES8QgVetzW9RAbLVrMTFUXP3dRY3",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:46:48Z",
+          "reserve_usd": 2491.9372,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3263.303834
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FoUphvCUc63uCcnBBtfQKczkaujGNfGXziy2uJuNpump",
+      "symbol": "BlueHippo",
+      "name": "The Blue Hippopotamus",
+      "birth_pool_address": "A8W7GeGZZGip9gJ4yVq9zwunoqswFe7PRCG3hH7oU6Av",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:46:07Z",
+      "top_pool_address": "A8W7GeGZZGip9gJ4yVq9zwunoqswFe7PRCG3hH7oU6Av",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1653.3148,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2053.216858,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "A8W7GeGZZGip9gJ4yVq9zwunoqswFe7PRCG3hH7oU6Av",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:46:07Z",
+          "reserve_usd": 1653.3148,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2053.216858
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "6AeHjfwD7pBd1SHkin5RRMRxgXBpWvvs2jrjo81PTRiX",
+      "symbol": "BS",
+      "name": "BREADSTICKS",
+      "birth_pool_address": "Hfk2boowp7hS7vLUF4LrBUxzp66LVYChy6ZQKtu5nMtw",
+      "birth_dex": "raydium-launchlab",
+      "birth_created_at": "2026-11-24T00:43:28Z",
+      "top_pool_address": "Hfk2boowp7hS7vLUF4LrBUxzp66LVYChy6ZQKtu5nMtw",
+      "top_pool_dex": "raydium-launchlab",
+      "reserve_usd": 1807.7103,
+      "h24_volume_usd": 14.4414943099,
+      "h24_tx_count": 1,
+      "fdv_usd": 1865.520268,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "Hfk2boowp7hS7vLUF4LrBUxzp66LVYChy6ZQKtu5nMtw",
+          "dex": "raydium-launchlab",
+          "created_at": "2026-11-24T00:43:28Z",
+          "reserve_usd": 1807.7103,
+          "h24_volume_usd": 14.4414943099,
+          "h24_tx": 1,
+          "fdv_usd": 1865.520268
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "86rtiiositQhxt3XXCBQJijCURgj8fdhbHf8Udndpump",
+      "symbol": "GOAT",
+      "name": "Goatcoin",
+      "birth_pool_address": "4ArhQvBXe62na8zAftgch4fCucbegGkCW9Tkms1C3DrB",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:43:13Z",
+      "top_pool_address": "4ArhQvBXe62na8zAftgch4fCucbegGkCW9Tkms1C3DrB",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1554.903,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2054.77101,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "4ArhQvBXe62na8zAftgch4fCucbegGkCW9Tkms1C3DrB",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:43:13Z",
+          "reserve_usd": 1554.903,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2054.77101
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4yuKoVGh8jTpzJxuwVJQbvonBoybxcY3gD4fXrihpump",
+      "symbol": "GOAT",
+      "name": "Goatcoin",
+      "birth_pool_address": "Bh5YJaw5QrrSG2YkKTM73qmMqJWo63T29Gt1Nqp52szv",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:42:33Z",
+      "top_pool_address": "Bh5YJaw5QrrSG2YkKTM73qmMqJWo63T29Gt1Nqp52szv",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2493.0939,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3291.838179,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "Bh5YJaw5QrrSG2YkKTM73qmMqJWo63T29Gt1Nqp52szv",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:42:33Z",
+          "reserve_usd": 2493.0939,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3291.838179
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "ETDzGUhetdUqPAvARG16pGGGbBfGRDzQDSgopn72pump",
+      "symbol": "albert",
+      "name": "albert",
+      "birth_pool_address": "4RuzbPVh2ZDMLsEujkL3MYXj6ooUVACfueyToAnJYn1c",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:41:16Z",
+      "top_pool_address": "3cwV3kmsnwTRdu3TRsWKvyeUR18V2sfX689xDBk4p9UB",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1329.5285,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1106.6799739823,
+      "n_pools": 4,
+      "pools": [
+        {
+          "address": "4RuzbPVh2ZDMLsEujkL3MYXj6ooUVACfueyToAnJYn1c",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:41:16Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 27583.3348249121
+        },
+        {
+          "address": "3cwV3kmsnwTRdu3TRsWKvyeUR18V2sfX689xDBk4p9UB",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:41:50Z",
+          "reserve_usd": 1329.5285,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1106.6799739823
+        },
+        {
+          "address": "BLLXvcjbyU7fNbVuP3rtf4KJdY3p68DZKThrCtW9zUvw",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:46:52Z",
+          "reserve_usd": 27.9182,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1414.7194844371
+        },
+        {
+          "address": "BxN8M2wrszgoGBRnqG1TgL7uCq2urc5yKyQipps6nTsE",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:49:20Z",
+          "reserve_usd": 479.9106,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 5359.5219434013
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4RUSW82K1zVUBvucqTuVQokMVbQb3umAMe2zJVs5pump",
+      "symbol": "SOLMAS",
+      "name": "SOLMAS",
+      "birth_pool_address": "7V9u42FG3Lf3j1TzRWedQJ4Uug5BADx5ago2yY7BnMwn",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:40:34Z",
+      "top_pool_address": "7V9u42FG3Lf3j1TzRWedQJ4Uug5BADx5ago2yY7BnMwn",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1556.6302,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2128.777596,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "7V9u42FG3Lf3j1TzRWedQJ4Uug5BADx5ago2yY7BnMwn",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:40:34Z",
+          "reserve_usd": 1556.6302,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2128.777596
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "8nwE8tipL89RGTt8vkKmUEtJAPXmrZosEb1618Rjpump",
+      "symbol": "CEO",
+      "name": "Chad Executive Officers",
+      "birth_pool_address": "7J2au9r5uFhyjkS6218iSP4yJedVovrBLvGRtJVgofcY",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:38:57Z",
+      "top_pool_address": "7J2au9r5uFhyjkS6218iSP4yJedVovrBLvGRtJVgofcY",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1360.1465,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2035.517363,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "7J2au9r5uFhyjkS6218iSP4yJedVovrBLvGRtJVgofcY",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:38:57Z",
+          "reserve_usd": 1360.1465,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2035.517363
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "HsyAjHPFhFtTNbCxY1Fqy3FULDcujhPUSY6oJwJUpump",
+      "symbol": "CEO",
+      "name": "Chad Executive Officers",
+      "birth_pool_address": "8p6K4ZnDmeAHccWSQ5jTYbkMwRuo8hhhcDWdE7TmFFD7",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:38:40Z",
+      "top_pool_address": "8p6K4ZnDmeAHccWSQ5jTYbkMwRuo8hhhcDWdE7TmFFD7",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2573.8815,
+      "h24_volume_usd": 0.08308467639,
+      "h24_tx_count": 1,
+      "fdv_usd": 3346.601797,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "8p6K4ZnDmeAHccWSQ5jTYbkMwRuo8hhhcDWdE7TmFFD7",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:38:40Z",
+          "reserve_usd": 2573.8815,
+          "h24_volume_usd": 0.08308467639,
+          "h24_tx": 1,
+          "fdv_usd": 3346.601797
+        },
+        {
+          "address": "BNUgeXvQ3HVS4PG4s298fjaVybLL8RxLnt38NEJTz6ga",
+          "dex": "meteora",
+          "created_at": "2026-11-24T00:41:52Z",
+          "reserve_usd": 164.0913,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 14800.391
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "3Ezuf8un3pUgbEMg9oPbD6hq7X23c4SvjfXRnGNVpump",
+      "symbol": "CHADLON",
+      "name": "Chadlon Musk",
+      "birth_pool_address": "CV3paFfeymdQ8gBHpWKrbprCnTv66yAyvRz8GpEkDj3U",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:37:43Z",
+      "top_pool_address": "CV3paFfeymdQ8gBHpWKrbprCnTv66yAyvRz8GpEkDj3U",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 5864.29163132987,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 28321.8250339594,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "CV3paFfeymdQ8gBHpWKrbprCnTv66yAyvRz8GpEkDj3U",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:37:43Z",
+          "reserve_usd": 5864.29163132987,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 28321.8250339594
+        },
+        {
+          "address": "HsgM5eESRq9Fhx74FEW9s99p29ni5wtgsFqZiRngKu13",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:38:10Z",
+          "reserve_usd": 1348.4012,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1355.4695816826
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FkfAaVxFYCFURYPUxgfD6GAvqEJykiCUUD43qtzKpump",
+      "symbol": "CEO",
+      "name": "Chad Executive Officers",
+      "birth_pool_address": "9dMzcGzgnuPZHJeviYnzL2kMUkfMunVJSPCJnyBCvbZQ",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:38:07Z",
+      "top_pool_address": "9dMzcGzgnuPZHJeviYnzL2kMUkfMunVJSPCJnyBCvbZQ",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2139.1262,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2881.839378,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "9dMzcGzgnuPZHJeviYnzL2kMUkfMunVJSPCJnyBCvbZQ",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:38:07Z",
+          "reserve_usd": 2139.1262,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2881.839378
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "EjTLxxQQtPjt5RjJtGRgZgw1VkwBaaoacj4f8A9GbNRT",
+      "symbol": "GIGAS",
+      "name": "The Gigas",
+      "birth_pool_address": "FauPyhux11XDGfmTgKsCa6b7mREGRFxZAW56gUG1LVRR",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:37:05Z",
+      "top_pool_address": "FauPyhux11XDGfmTgKsCa6b7mREGRFxZAW56gUG1LVRR",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1392.7656,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2023.620598,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "FauPyhux11XDGfmTgKsCa6b7mREGRFxZAW56gUG1LVRR",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:37:05Z",
+          "reserve_usd": 1392.7656,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2023.620598
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "J6a5NSD2xyEERLLbkMvLhYSWnCfaXLYeo9du1RUrpump",
+      "symbol": "LONG",
+      "name": "The Big Long",
+      "birth_pool_address": "J3VNt5APvv64qvNLyW6Hn3GJk9dh8EymstU6TJxPeHKy",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:33:49Z",
+      "top_pool_address": "J3VNt5APvv64qvNLyW6Hn3GJk9dh8EymstU6TJxPeHKy",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 5047.78840331945,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 27411.693443747,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "J3VNt5APvv64qvNLyW6Hn3GJk9dh8EymstU6TJxPeHKy",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:33:49Z",
+          "reserve_usd": 5047.78840331945,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 27411.693443747
+        },
+        {
+          "address": "8BGrPY2iNaMUDmw1JhmHWPdaqkBfaDyzNKshw7bqK1Ra",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:35:08Z",
+          "reserve_usd": 1206.505,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1320.6986596286
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "58oYAAY6m58qSBF8E9MCAwSKLWzTueHwW93rq34Qkg8B",
+      "symbol": "JIMMY",
+      "name": "Jimmy Rustles",
+      "birth_pool_address": "AVQGV1T989LC3i1RsHvRr5RUMM1RiAwCkmz4CqMahjqE",
+      "birth_dex": "meteora-dbc",
+      "birth_created_at": "2026-11-24T00:21:40Z",
+      "top_pool_address": "3W56wLSNF7Ex75jr1SCR33kMNS8STV26WB6LoLt5oPzS",
+      "top_pool_dex": "meteora-damm-v2",
+      "reserve_usd": 7.2661,
+      "h24_volume_usd": 19.956062994,
+      "h24_tx_count": 101,
+      "fdv_usd": 19.53386461,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "AVQGV1T989LC3i1RsHvRr5RUMM1RiAwCkmz4CqMahjqE",
+          "dex": "meteora-dbc",
+          "created_at": "2026-11-24T00:21:40Z",
+          "reserve_usd": 6.43544634134409,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 29322.96738
+        },
+        {
+          "address": "3W56wLSNF7Ex75jr1SCR33kMNS8STV26WB6LoLt5oPzS",
+          "dex": "meteora-damm-v2",
+          "created_at": "2026-11-24T00:34:50Z",
+          "reserve_usd": 7.2661,
+          "h24_volume_usd": 19.956062994,
+          "h24_tx": 101,
+          "fdv_usd": 19.53386461
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "7vCWEckipL8JZ7sHMh9b75T1gcxJytdDYhHRZvLMpump",
+      "symbol": "BARRON",
+      "name": "OFFICIAL BARRON",
+      "birth_pool_address": "8GEDbLJTRr1KDAwJWfACHitKWyjy7FDidse6Rvd8K1NW",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:21:35Z",
+      "top_pool_address": "8GEDbLJTRr1KDAwJWfACHitKWyjy7FDidse6Rvd8K1NW",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 3690.17539044834,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 17894.10298,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "8GEDbLJTRr1KDAwJWfACHitKWyjy7FDidse6Rvd8K1NW",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:21:35Z",
+          "reserve_usd": 3690.17539044834,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 17894.10298
+        },
+        {
+          "address": "GfjFpfPjzwACk97YiswEDQADuYqTkqLxQ4NVRVRvn7fK",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:34:24Z",
+          "reserve_usd": 1400.7749,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1352.476083
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FxMYpzTdpEQVAjrR8WnMqEqBeDcYFbZ23xBtJWCkpump",
+      "symbol": "SOLVRS",
+      "name": "SOL VILLAGE 2",
+      "birth_pool_address": "DAR8rGrmDZS38DCxWLNE9bSN7uy4pjF4x9uiJxyg7B16",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:34:17Z",
+      "top_pool_address": "DAR8rGrmDZS38DCxWLNE9bSN7uy4pjF4x9uiJxyg7B16",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1311.2788,
+      "h24_volume_usd": 3.8561083275,
+      "h24_tx_count": 3,
+      "fdv_usd": 1674.264972,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "DAR8rGrmDZS38DCxWLNE9bSN7uy4pjF4x9uiJxyg7B16",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:34:17Z",
+          "reserve_usd": 1311.2788,
+          "h24_volume_usd": 3.8561083275,
+          "h24_tx": 3,
+          "fdv_usd": 1674.264972
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "CG9pUu5P63HsrC26hvn4Uqsg9d8kESkgH4YiLSDFpump",
+      "symbol": "MAU",
+      "name": "Justice For Mau",
+      "birth_pool_address": "ABSmNRGnanJLMSe8cTxoKJBan18osSmLFvTawZpFHMJD",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:30:08Z",
+      "top_pool_address": "ABSmNRGnanJLMSe8cTxoKJBan18osSmLFvTawZpFHMJD",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 5939.62835323024,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 28472.2158642623,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "ABSmNRGnanJLMSe8cTxoKJBan18osSmLFvTawZpFHMJD",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:30:08Z",
+          "reserve_usd": 5939.62835323024,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 28472.2158642623
+        },
+        {
+          "address": "494RaDGfySZEghHB8AkkFTjPnHsF2jAs7VtJhYywwpEZ",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:33:08Z",
+          "reserve_usd": 1411.0064,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1316.5324517219
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "GhBnfsFHunL2SN5V5B86j2XGd3uSr4bw9Jo5v9PTpump",
+      "symbol": "FIONA",
+      "name": "Fiona the hippo",
+      "birth_pool_address": "9fNtKohQ1QHXrPcDEEHw5zMDrJgYzVcpf9B3STaWXNRW",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:32:33Z",
+      "top_pool_address": "9fNtKohQ1QHXrPcDEEHw5zMDrJgYzVcpf9B3STaWXNRW",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1516.9725,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2049.551255,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "9fNtKohQ1QHXrPcDEEHw5zMDrJgYzVcpf9B3STaWXNRW",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:32:33Z",
+          "reserve_usd": 1516.9725,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2049.551255
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "55Xsu8Pte181LTsqWVvYhrAhHCdiVmsN9wvvyd4WEn4R",
+      "symbol": "ZCRYPT",
+      "name": "Zcryption",
+      "birth_pool_address": "GiF6rYXQPx3Pqvj7WNxUBKJnNp4Nm8mK8n7MGVGXVYHf",
+      "birth_dex": "bags-fm",
+      "birth_created_at": "2026-11-24T00:26:16Z",
+      "top_pool_address": "7ja9wHqBn6uQZzVm6x2Ujk1Wvpxv7aeMAdcQB75RkZCT",
+      "top_pool_dex": "meteora-damm-v2",
+      "reserve_usd": 1.6127,
+      "h24_volume_usd": 23.4643433904,
+      "h24_tx_count": 139,
+      "fdv_usd": 7.384832871,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "GiF6rYXQPx3Pqvj7WNxUBKJnNp4Nm8mK8n7MGVGXVYHf",
+          "dex": "bags-fm",
+          "created_at": "2026-11-24T00:26:16Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 359815.0707
+        },
+        {
+          "address": "7ja9wHqBn6uQZzVm6x2Ujk1Wvpxv7aeMAdcQB75RkZCT",
+          "dex": "meteora-damm-v2",
+          "created_at": "2026-11-24T00:31:48Z",
+          "reserve_usd": 1.6127,
+          "h24_volume_usd": 23.4643433904,
+          "h24_tx": 139,
+          "fdv_usd": 7.384832871
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "94Q2tbgVcbiP1WkPuzWUjtdsDgd5VDwon6ncnfbmpump",
+      "symbol": "GOLDSOL",
+      "name": "Solana Gold",
+      "birth_pool_address": "2CKyTvug9THzDmM8vwrtHVvCDLgK4MXTdZQn8EggZzFS",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:30:15Z",
+      "top_pool_address": "2CKyTvug9THzDmM8vwrtHVvCDLgK4MXTdZQn8EggZzFS",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 6079.97622373217,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 27502.7121809818,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "2CKyTvug9THzDmM8vwrtHVvCDLgK4MXTdZQn8EggZzFS",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:30:15Z",
+          "reserve_usd": 6079.97622373217,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 27502.7121809818
+        },
+        {
+          "address": "5qNJ8n8Qt3VzLUR46GHNzeQzeM1UiBom53CXpeCWo3jL",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:31:48Z",
+          "reserve_usd": 1241.878,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1365.1088819385
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "kpD9MSKBDSNFqvsEAVkQH1PhKGwVYGD5Coo7YFggoLd",
+      "symbol": "GOLDSOL",
+      "name": "Solana Gold",
+      "birth_pool_address": "AUciLwp8Nfb8kA2ECoTWL3GFVvHcv4Pm336ta5B8u3TS",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:28:03Z",
+      "top_pool_address": "AUciLwp8Nfb8kA2ECoTWL3GFVvHcv4Pm336ta5B8u3TS",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 6090.17214435978,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 27957.0710920667,
+      "n_pools": 5,
+      "pools": [
+        {
+          "address": "AUciLwp8Nfb8kA2ECoTWL3GFVvHcv4Pm336ta5B8u3TS",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:28:03Z",
+          "reserve_usd": 6090.17214435978,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 27957.0710920667
+        },
+        {
+          "address": "5AT4cDvEZyEehFTmGhN27eNraJzSH2NfN25hUagvKChz",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:30:55Z",
+          "reserve_usd": 1305.1277,
+          "h24_volume_usd": 14.7713265256,
+          "h24_tx": 86,
+          "fdv_usd": 1280.6165398816
+        },
+        {
+          "address": "6gkFzax51yKEQxcfk4JBsJXmWi66wn2i9ugg6BYC3HtW",
+          "dex": "meteora-damm-v2",
+          "created_at": "2026-11-24T00:31:34Z",
+          "reserve_usd": 39.4776973802373,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 9619.4843704345
+        },
+        {
+          "address": "4QwzU8enuq1rVEYCzvDo1LQ9GQC69HgnVwW6X3HvqKUf",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:36:52Z",
+          "reserve_usd": 671.9286,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 16190.1757650911
+        },
+        {
+          "address": "5NJMYR8XtCLhS5MpMPhMJwwaTueNHiYvwvkmDwhDw462",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:38:09Z",
+          "reserve_usd": 188.0963,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 6070.3991863603
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Gt7hnMQ8hsLoKhLtAzGe558BFGWeTWQ8qMWE3UUqpump",
+      "symbol": "GI",
+      "name": "Gold Inu",
+      "birth_pool_address": "AqupQBMa9rmFdJ1iE8Sc7VjbAScHP1G5URPdAU3uv6S6",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:30:17Z",
+      "top_pool_address": "AqupQBMa9rmFdJ1iE8Sc7VjbAScHP1G5URPdAU3uv6S6",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2350.5802,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 3070.890569,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "AqupQBMa9rmFdJ1iE8Sc7VjbAScHP1G5URPdAU3uv6S6",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:30:17Z",
+          "reserve_usd": 2350.5802,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3070.890569
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "7pY2hMGCqWQ5ovZ9FWw9F7ggCgcyNbNMyKuauhLF9Pj8",
+      "symbol": "GOLDSOL",
+      "name": "Solana Gold",
+      "birth_pool_address": "EUzWbbCzdLpJ7oLAr3sNrmtuYhxbVZcotc7GmrDZTTWK",
+      "birth_dex": "meteora-damm-v2",
+      "birth_created_at": "2026-11-24T00:30:11Z",
+      "top_pool_address": "BTG31dyJvjshCbGubJyofGrkQH1VvEQhezUu4frWuEXr",
+      "top_pool_dex": "meteora-damm-v2",
+      "reserve_usd": 5.8105,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 10462748.04,
+      "n_pools": 4,
+      "pools": [
+        {
+          "address": "EUzWbbCzdLpJ7oLAr3sNrmtuYhxbVZcotc7GmrDZTTWK",
+          "dex": "meteora-damm-v2",
+          "created_at": "2026-11-24T00:30:11Z",
+          "reserve_usd": 1.0973,
+          "h24_volume_usd": 15.1449084253,
+          "h24_tx": 149,
+          "fdv_usd": 108913573.2
+        },
+        {
+          "address": "8ac9LwUtAyhaax45U8pudQyoF525uxNM9pp4z58qAuhZ",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:30:11Z",
+          "reserve_usd": 4.50468535818309e-7,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 69957.93056
+        },
+        {
+          "address": "9seXUmgoV8hPzwSEmV3GFP8M7h97kCFVMtaU9VReYHus",
+          "dex": "meteora-dbc",
+          "created_at": "2026-11-24T00:30:11Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 0.03254624916
+        },
+        {
+          "address": "BTG31dyJvjshCbGubJyofGrkQH1VvEQhezUu4frWuEXr",
+          "dex": "meteora-damm-v2",
+          "created_at": "2026-11-27T01:43:39Z",
+          "reserve_usd": 5.8105,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 10462748.04
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "9gpLEtUns9ZbQXehtEgukXG7SXPqXGwxBiFvxaUzpump",
+      "symbol": "Rizzmas",
+      "name": "Rizzmas 2026",
+      "birth_pool_address": "A9g8BjCoGDxvUbLuvSqmw1a19ZYb1eFYdP9aSkREU5te",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:29:49Z",
+      "top_pool_address": "A9g8BjCoGDxvUbLuvSqmw1a19ZYb1eFYdP9aSkREU5te",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1323.382,
+      "h24_volume_usd": 12.7649389074,
+      "h24_tx_count": 105,
+      "fdv_usd": 1664.175069,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "A9g8BjCoGDxvUbLuvSqmw1a19ZYb1eFYdP9aSkREU5te",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:29:49Z",
+          "reserve_usd": 1323.382,
+          "h24_volume_usd": 12.7649389074,
+          "h24_tx": 105,
+          "fdv_usd": 1664.175069
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "6betg7N1jBydMx78GHqLTRwWy1gmT9ZfBxAsKuwwpump",
+      "symbol": "adrop",
+      "name": "amorphious drop",
+      "birth_pool_address": "A9KeHPNpc5D6nhsv5ti3hC6wbk2tT97RPmv1PcbaKDst",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:29:23Z",
+      "top_pool_address": "A9KeHPNpc5D6nhsv5ti3hC6wbk2tT97RPmv1PcbaKDst",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1480.8152,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2049.484941,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "A9KeHPNpc5D6nhsv5ti3hC6wbk2tT97RPmv1PcbaKDst",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:29:23Z",
+          "reserve_usd": 1480.8152,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2049.484941
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "6ArRZiiM5dSeZZSMoBCt6hvRm47udPdwV8KEWCM8pump",
+      "symbol": "sol",
+      "name": "goku coin",
+      "birth_pool_address": "GDCth4o6x9rUowbs8LFjniRNTqytpMyGV7tovbA8jgd2",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:27:36Z",
+      "top_pool_address": "GDCth4o6x9rUowbs8LFjniRNTqytpMyGV7tovbA8jgd2",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 139.7906,
+      "h24_volume_usd": 17.4488119622,
+      "h24_tx_count": 87,
+      "fdv_usd": 361.153631,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "GDCth4o6x9rUowbs8LFjniRNTqytpMyGV7tovbA8jgd2",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:27:36Z",
+          "reserve_usd": 139.7906,
+          "h24_volume_usd": 17.4488119622,
+          "h24_tx": 87,
+          "fdv_usd": 361.153631
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "9GLP5YmdXqNYLbR7JsHfqN5TPm1kdrcGSrXiHqa5pump",
+      "symbol": "HODL",
+      "name": "HODL 20K",
+      "birth_pool_address": "DUipZHn9KLSgiJ8rPgxZ24Dw52QQajQT7EcrTT5adAUk",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:27:18Z",
+      "top_pool_address": "DUipZHn9KLSgiJ8rPgxZ24Dw52QQajQT7EcrTT5adAUk",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 384.0716,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 919.7983212,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "DUipZHn9KLSgiJ8rPgxZ24Dw52QQajQT7EcrTT5adAUk",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:27:18Z",
+          "reserve_usd": 384.0716,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 919.7983212
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FGCF4ZfnNJDZth6Yy78o88od45kK1HLV5b5X8yp2pump",
+      "symbol": "RSI",
+      "name": "Retarded Starving Inu",
+      "birth_pool_address": "6d56XCtBy17oin1BKZKabSkWTcnjuLZ39HEWhr4zZ1pX",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:23:19Z",
+      "top_pool_address": "6d56XCtBy17oin1BKZKabSkWTcnjuLZ39HEWhr4zZ1pX",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 6080.38013188353,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 23124.9638234958,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "6d56XCtBy17oin1BKZKabSkWTcnjuLZ39HEWhr4zZ1pX",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:23:19Z",
+          "reserve_usd": 6080.38013188353,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 23124.9638234958
+        },
+        {
+          "address": "LnaTjpZm5amMkUqjq1JUbmCBHxE9DpKqYP2Svsjvji3",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:24:46Z",
+          "reserve_usd": 1558.8966,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1604.5517084218
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "8zFQVSZGmhQZUvYi3Xctebm1W9tWYHUNRzqbGJRKpump",
+      "symbol": "TI",
+      "name": "Thanksgiving Inu",
+      "birth_pool_address": "6trf7NBBwDouDvUdgzUqCmf8773n3fxZfuchfnEkFV93",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:24:41Z",
+      "top_pool_address": "6trf7NBBwDouDvUdgzUqCmf8773n3fxZfuchfnEkFV93",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1346.4332,
+      "h24_volume_usd": 51.2685248021,
+      "h24_tx_count": 1,
+      "fdv_usd": 1761.021581,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "6trf7NBBwDouDvUdgzUqCmf8773n3fxZfuchfnEkFV93",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:24:41Z",
+          "reserve_usd": 1346.4332,
+          "h24_volume_usd": 51.2685248021,
+          "h24_tx": 1,
+          "fdv_usd": 1761.021581
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "7FsqevgVeuDAU61BgdSYveSoyUHzJxxdKgctNHf5KLyz",
+      "symbol": "RSI",
+      "name": "Retarded Super Inu",
+      "birth_pool_address": "6tqZxdqPRu137y7bYmxFPEdSaQjocMyTdVhQMwRMZn1n",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:18:10Z",
+      "top_pool_address": "48ey8QBJ9uQcvo8oNz9xw5DEF4E6hbKpnirEeHWYz5iK",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1247.5779,
+      "h24_volume_usd": 21.845644573,
+      "h24_tx_count": 100,
+      "fdv_usd": 1208.5751553201,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "6tqZxdqPRu137y7bYmxFPEdSaQjocMyTdVhQMwRMZn1n",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:18:10Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 20973.9378068035
+        },
+        {
+          "address": "48ey8QBJ9uQcvo8oNz9xw5DEF4E6hbKpnirEeHWYz5iK",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:23:10Z",
+          "reserve_usd": 1247.5779,
+          "h24_volume_usd": 21.845644573,
+          "h24_tx": 100,
+          "fdv_usd": 1208.5751553201
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "B8Ld7fHUG8qeZg4DakgZw6RmJYt7uXormuxRxAAG6dfd",
+      "symbol": "Elliot",
+      "name": "Be Like Elliot",
+      "birth_pool_address": "AEzpQnrDfXz9Ju12QS7VQDF1vfJwTPoQxFMmxW8sbsGm",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:20:11Z",
+      "top_pool_address": "AEzpQnrDfXz9Ju12QS7VQDF1vfJwTPoQxFMmxW8sbsGm",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 6086.68972620112,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 23097.3724796356,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "AEzpQnrDfXz9Ju12QS7VQDF1vfJwTPoQxFMmxW8sbsGm",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:20:11Z",
+          "reserve_usd": 6086.68972620112,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 23097.3724796356
+        },
+        {
+          "address": "Zh34yGwWWGtRWSvuyuFEmL5TSBRXWGX9xYQz1ndabx3",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:22:47Z",
+          "reserve_usd": 3099.0949,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 3417.6839212978
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FLX3arQBGtvNMmUH841u4fRgPhZhHkEyN1GUoM2gpump",
+      "symbol": "$GOBLIN",
+      "name": "Loot Goblin",
+      "birth_pool_address": "6wfxUAURr13ZAmfXSxn7Cw3o5uN7JKVAe1JDqc1wDJTn",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:22:11Z",
+      "top_pool_address": "6wfxUAURr13ZAmfXSxn7Cw3o5uN7JKVAe1JDqc1wDJTn",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 531.654,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1435.054635,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "6wfxUAURr13ZAmfXSxn7Cw3o5uN7JKVAe1JDqc1wDJTn",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:22:11Z",
+          "reserve_usd": 531.654,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1435.054635
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "4vndJKJwkdHwTBMUwTWg9Tu5WfX8GgJ26WQLbYxPpump",
+      "symbol": "MAU",
+      "name": "Justice For Mau",
+      "birth_pool_address": "BjUbieAuhsA6rSoDZPBs1Vth8rwHLG5diEXX15oAzLpf",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:20:11Z",
+      "top_pool_address": "BjUbieAuhsA6rSoDZPBs1Vth8rwHLG5diEXX15oAzLpf",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1327.0935,
+      "h24_volume_usd": 22.6565300018,
+      "h24_tx_count": 96,
+      "fdv_usd": 1673.761416,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "BjUbieAuhsA6rSoDZPBs1Vth8rwHLG5diEXX15oAzLpf",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:20:11Z",
+          "reserve_usd": 1327.0935,
+          "h24_volume_usd": 22.6565300018,
+          "h24_tx": 96,
+          "fdv_usd": 1673.761416
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "HTZZdcLpTT38QyTBRAwSrGTPBYu8Q2SXAEsbMP3npump",
+      "symbol": "TRUMPER",
+      "name": "Trumpersonator",
+      "birth_pool_address": "5zQ7Tfu1qEJSySDUESTNVePt6wda1jvRUgpJxeAgPCu9",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:13:39Z",
+      "top_pool_address": "8VrjFNTyGfdBBJ3sEbxvLMY6rZGKmK3pfaQL1CiB8mPg",
+      "top_pool_dex": "pumpswap",
+      "reserve_usd": 1216.2964,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 1330.0224581908,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "5zQ7Tfu1qEJSySDUESTNVePt6wda1jvRUgpJxeAgPCu9",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:13:39Z",
+          "reserve_usd": 0,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 27754.2575352029
+        },
+        {
+          "address": "8VrjFNTyGfdBBJ3sEbxvLMY6rZGKmK3pfaQL1CiB8mPg",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:15:46Z",
+          "reserve_usd": 1216.2964,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1330.0224581908
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "CHU2HyqLhqtDnGgoWkoBQTBSsi99GXxJ8shTMnRfqaxW",
+      "symbol": "JensHIM",
+      "name": "JensHIM",
+      "birth_pool_address": "EArd37AdAdikXUPK74NTog9uU6ejmuRakNhuu474yHpp",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:14:26Z",
+      "top_pool_address": "EArd37AdAdikXUPK74NTog9uU6ejmuRakNhuu474yHpp",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2122.9202,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2839.174134,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "EArd37AdAdikXUPK74NTog9uU6ejmuRakNhuu474yHpp",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:14:26Z",
+          "reserve_usd": 2122.9202,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2839.174134
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "BDt8NVB5MtGZ4ARXMNEkZ7FjE7MXLFfrAp9fZrWBpump",
+      "symbol": "$GUESSWHO",
+      "name": "GUESS WHO BACK",
+      "birth_pool_address": "61ZZrxzEnJtBztaN6kQEeoQJ2R48oSenWu4wG4JQpmNU",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:08:12Z",
+      "top_pool_address": "61ZZrxzEnJtBztaN6kQEeoQJ2R48oSenWu4wG4JQpmNU",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 52.5827528927927,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 124.77819892,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "61ZZrxzEnJtBztaN6kQEeoQJ2R48oSenWu4wG4JQpmNU",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:08:12Z",
+          "reserve_usd": 52.5827528927927,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 124.77819892
+        },
+        {
+          "address": "2NU6WiHTUWQ7Mvvj62ko7HL77hSX3zpzC8ArSBaH2isU",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:12:02Z",
+          "reserve_usd": 2.1404,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1.141643715
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FHrJpB52HyvQhD4PjvcWa6epuPetDuPDd3wrFjfkpump",
+      "symbol": "Present",
+      "name": "Present Coin",
+      "birth_pool_address": "7cKBJJ89BpstMj9rPasJB97U5XqT9rphmR5NZg4drxsT",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:10:52Z",
+      "top_pool_address": "7cKBJJ89BpstMj9rPasJB97U5XqT9rphmR5NZg4drxsT",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 49.0093,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 84.12892742,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "7cKBJJ89BpstMj9rPasJB97U5XqT9rphmR5NZg4drxsT",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:10:52Z",
+          "reserve_usd": 49.0093,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 84.12892742
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Fx7v7Qe4fZCnc8MqAhRMvy6eE6EGTH2vfSxXxSQRpump",
+      "symbol": "3sat",
+      "name": "3sat",
+      "birth_pool_address": "J6gdf6rZEefkWTx9GJLXT9TfJoFWtwUGXzSuSAaxdFgL",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:10:18Z",
+      "top_pool_address": "J6gdf6rZEefkWTx9GJLXT9TfJoFWtwUGXzSuSAaxdFgL",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 2025.759,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2996.269817,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "J6gdf6rZEefkWTx9GJLXT9TfJoFWtwUGXzSuSAaxdFgL",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:10:18Z",
+          "reserve_usd": 2025.759,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2996.269817
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "3rA7m1W7h8H4Jvj7kxiwmQGAzGR4zB5d7Xe7Wbkepump",
+      "symbol": "senta",
+      "name": "senta",
+      "birth_pool_address": "47gZMyPRhprY43mb8CU6cmzRvaZ13ijE8otzJtG2HMjn",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:09:48Z",
+      "top_pool_address": "47gZMyPRhprY43mb8CU6cmzRvaZ13ijE8otzJtG2HMjn",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1517.4981,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2054.651819,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "47gZMyPRhprY43mb8CU6cmzRvaZ13ijE8otzJtG2HMjn",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:09:48Z",
+          "reserve_usd": 1517.4981,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2054.651819
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "AwMsbSwZwH314ezp3zVRnrHmJG8YGo6N3FxU2XfFpump",
+      "symbol": "CC",
+      "name": "Christmas Coin",
+      "birth_pool_address": "CXT5Z5DvDEjMboBY1nzaDpj2SsFRPm62UyGpQLJCxF9j",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:05:54Z",
+      "top_pool_address": "CXT5Z5DvDEjMboBY1nzaDpj2SsFRPm62UyGpQLJCxF9j",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 30.5620665475405,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 554.0001656,
+      "n_pools": 2,
+      "pools": [
+        {
+          "address": "CXT5Z5DvDEjMboBY1nzaDpj2SsFRPm62UyGpQLJCxF9j",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:05:54Z",
+          "reserve_usd": 30.5620665475405,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 554.0001656
+        },
+        {
+          "address": "DgWuCgYrJau5asRfqpySunLNqRP5q52kzHd6PRx9gT1H",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:08:11Z",
+          "reserve_usd": 13.6706,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 9.414030726
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "FmfZ7x2KmfFe8n2nErk2ajJBbMF6HmfTTwE3Hyzpump",
+      "symbol": "Christmas",
+      "name": "Christmas Coin",
+      "birth_pool_address": "BYUyWK2KnWqvMy59qaop2SLSPhhqBnqHSF9TqUZzMVzK",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:03:07Z",
+      "top_pool_address": "BYUyWK2KnWqvMy59qaop2SLSPhhqBnqHSF9TqUZzMVzK",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 6078.01992597724,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 28910.3986174042,
+      "n_pools": 6,
+      "pools": [
+        {
+          "address": "BYUyWK2KnWqvMy59qaop2SLSPhhqBnqHSF9TqUZzMVzK",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:03:07Z",
+          "reserve_usd": 6078.01992597724,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 28910.3986174042
+        },
+        {
+          "address": "BuhDyJLj2ATf3yk4CWLubpAF2nhTYX5vbH9CjtpqSL9o",
+          "dex": "pumpswap",
+          "created_at": "2026-11-24T00:07:36Z",
+          "reserve_usd": 1289.5947,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1325.8527383857
+        },
+        {
+          "address": "6SLpCoDU7TcqneG8bTfx7LCvuBstL4PnpoM4hvynEYfx",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:09:42Z",
+          "reserve_usd": 1022.9118,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 49346.1704131884
+        },
+        {
+          "address": "DbC7nsWguvkdUEebvYqJHxVgcWXcuyW9F2y2wjwwghfa",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:09:59Z",
+          "reserve_usd": 35.4183,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1735.0391763611
+        },
+        {
+          "address": "7cKBJJ89BpstMj9rPasJB97U5XqT9rphmR5NZg4drxsT",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:10:52Z",
+          "reserve_usd": 49.0093,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 1510.2701247515
+        },
+        {
+          "address": "2K8QbcP91d7ZgjxUfsBjhLxvp6FCJL5mFD96zXMv73C9",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:10:53Z",
+          "reserve_usd": 714.7464,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 43509.3897868491
+        }
+      ]
+    },
+    {
+      "slice": "14d",
+      "mint": "Drn4MKW91Q2rQu5gjSHDnpz5vdK6k13S2P5GoTqDpump",
+      "symbol": "Emmet",
+      "name": "Emmet The Bear",
+      "birth_pool_address": "HKEF1zzNXhVSh9UVgeev6EeP3rmF4WeD49dWL7uiTRYj",
+      "birth_dex": "pump-fun",
+      "birth_created_at": "2026-11-24T00:05:06Z",
+      "top_pool_address": "HKEF1zzNXhVSh9UVgeev6EeP3rmF4WeD49dWL7uiTRYj",
+      "top_pool_dex": "pump-fun",
+      "reserve_usd": 1626.8271,
+      "h24_volume_usd": 0,
+      "h24_tx_count": 0,
+      "fdv_usd": 2501.810349,
+      "n_pools": 1,
+      "pools": [
+        {
+          "address": "HKEF1zzNXhVSh9UVgeev6EeP3rmF4WeD49dWL7uiTRYj",
+          "dex": "pump-fun",
+          "created_at": "2026-11-24T00:05:06Z",
+          "reserve_usd": 1626.8271,
+          "h24_volume_usd": 0,
+          "h24_tx": 0,
+          "fdv_usd": 2501.810349
+        }
+      ]
+    }
+  ]
+}
