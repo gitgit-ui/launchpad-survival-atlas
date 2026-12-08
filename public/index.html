@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launchpad Survival Atlas — how many Solana launches are still alive?</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1a2332; background: #f4f6f8; line-height: 1.55; }
+  header { background: #101c2e; color: #fff; padding: 28px 20px 22px; }
+  header .wrap, main .wrap { max-width: 980px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: 30px; line-height: 1.15; }
+  header p { margin: 4px 0; color: #b9c4d4; font-size: 15px; }
+  header .attr { font-size: 13px; color: #8fa0b5; }
+  main { padding: 24px 20px 48px; }
+  section { background: #fff; border: 1px solid #dfe4ea; border-radius: 10px; padding: 22px 24px; margin-bottom: 22px; }
+  h2 { margin: 0 0 10px; font-size: 20px; }
+  h2::before { content: ''; display: block; width: 28px; height: 3px; background: #0b6e3f; border-radius: 2px; margin-bottom: 8px; }
+  h3 { margin: 18px 0 8px; font-size: 15px; }
+  .lede { color: #5a6b80; font-size: 14px; margin-top: 0; }
+  .headline { text-align: left; }
+  .headline .kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #0b6e3f; font-weight: 700; margin-bottom: 6px; }
+  .headline .big { font-size: 72px; font-weight: 800; color: #0b6e3f; line-height: 1; }
+  .headline .big small { font-size: 28px; font-weight: 700; }
+  .headline p { font-size: 18px; margin: 10px 0 4px; }
+  .headline .sub { color: #5a6b80; font-size: 15px; }
+  /* Survival: four separate cohort cards, NOT one continuous curve */
+  .cohort-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 14px; }
+  .cohort-card { border: 1px solid #dfe4ea; border-radius: 10px; padding: 14px 16px; background: #fbfcfd; }
+  .cohort-card .cage { font-size: 14px; }
+  .cohort-card .cpct { font-size: 30px; font-weight: 800; line-height: 1.1; margin: 4px 0 2px; }
+  .cohort-card .csub { font-size: 13px; color: #5a6b80; }
+  .cohort-card.hero { border: 2px solid #b3402e; background: #fdf6f5; }
+  .cohort-card.hero .cpct { color: #b3402e; font-size: 36px; }
+  .cohort-card.listed { background: repeating-linear-gradient(-45deg, #f4f6f8, #f4f6f8 8px, #edf0f3 8px, #edf0f3 16px); }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 999px; padding: 2px 8px; margin-left: 6px; vertical-align: middle; white-space: nowrap; }
+  .badge.red { background: #fde8e4; color: #b3402e; }
+  .badge.amber { background: #fef3c7; color: #8a6d00; }
+  .badge.grey { background: #e8edf2; color: #5a6b80; }
+  .divider-note { border-top: 1px dashed #cbd5e1; margin: 16px 0 0; padding-top: 14px; font-size: 14px; color: #334155; }
+  .divider-note b { color: #1a2332; }
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .table-scroll table { min-width: 560px; }
+  .table-scroll.wide table { min-width: 640px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e8edf2; }
+  th { color: #5a6b80; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .flag { color: #8a6d00; font-size: 12px; }
+  .agebtns { margin-bottom: 10px; }
+  .agebtns button { border: 1px solid #cbd5e1; background: #fff; color: #1a2332; border-radius: 999px; padding: 6px 14px; margin-right: 6px; margin-bottom: 4px; font-size: 14px; cursor: pointer; }
+  .agebtns button.active { background: #101c2e; color: #fff; border-color: #101c2e; }
+  .dexbar { height: 6px; background: #e8edf2; border-radius: 3px; margin-top: 5px; min-width: 64px; }
+  .dexbar > i { display: block; height: 100%; background: #0b6e3f; border-radius: 3px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .card { border: 1px solid #dfe4ea; border-radius: 10px; padding: 16px; background: #fbfcfd; }
+  .card h3 { margin-top: 0; }
+  .card .tag { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 10px; margin-bottom: 8px; }
+  .tag.survivor { background: #dcf2e4; color: #0b6e3f; }
+  .tag.graduated { background: #dbeafe; color: #1d4ed8; }
+  .tag.dead { background: #fde8e4; color: #b3402e; }
+  .card .stat { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid #eef1f4; font-size: 15px; }
+  .card .stat span { color: #5a6b80; }
+  .card .stat b { font-variant-numeric: tabular-nums; }
+  .card dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 14px; margin: 10px 0; }
+  .card dt { color: #5a6b80; }
+  .card dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: normal; word-break: keep-all; }
+  .card p.note { font-size: 14px; color: #334155; }
+  .card .mint { font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #5a6b80; word-break: break-all; }
+  .mini-bars { display: flex; align-items: flex-end; gap: 4px; height: 88px; margin: 12px 0 4px; padding: 6px 4px 0; background: #f4f6f8; border-radius: 6px; }
+  .mini-bars .mb { flex: 1; background: #0b6e3f; border-radius: 2px 2px 0 0; min-height: 3px; }
+  .mini-bars .mb.dead { background: #cbd5e1; }
+  .mini-cap { font-size: 12px; color: #5a6b80; }
+  .method { background: #fff8e6; border-color: #e8d9a0; }
+  .method li { margin-bottom: 8px; }
+  .share { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start; }
+  .share-text { flex: 1; min-width: 260px; background: #f0f7f2; border: 1px solid #bcdcc4; border-left: 4px solid #0b6e3f; border-radius: 8px; padding: 12px 14px; font-size: 15px; line-height: 1.55; }
+  .btn { display: inline-block; border: 1px solid #101c2e; background: #101c2e; color: #fff; border-radius: 8px; padding: 9px 16px; font-size: 14px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  .btn.ghost { background: #fff; color: #101c2e; }
+  footer { color: #5a6b80; font-size: 13px; text-align: center; padding: 0 20px 30px; }
+  .err { color: #b3402e; }
+  @media (max-width: 640px) {
+    header h1 { font-size: 24px; }
+    main { padding: 16px 12px 32px; }
+    section { padding: 16px 14px; margin-bottom: 16px; }
+    .headline .big { font-size: 52px; }
+    .headline p { font-size: 16px; }
+    table { font-size: 13px; }
+    th, td { padding: 6px 8px; }
+    .cohort-grid { grid-template-columns: 1fr 1fr; }
+    .cohort-card.hero { grid-column: 1 / -1; }
+    .share { flex-direction: column; align-items: stretch; }
+    .share .btn { text-align: center; }
+    .card .stat { font-size: 14px; }
+    /* On small screens the by-DEX table drops its two least-essential columns
+       (median liquidity, traded <1h — the median is still quoted in the note
+       below the table) so First DEX / Launched / Alive fit without scrolling. */
+    .opt { display: none; }
+    .table-scroll.wide table { min-width: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Launchpad Survival Atlas</h1>
+    <p>Of every Solana token launched in an hour, how many are still alive — and which launchpad kills the fewest?</p>
+    <p class="attr" id="asof">Loading… · Data: CoinGecko API</p>
+  </div>
+</header>
+<main><div class="wrap">
+  <section class="headline" id="headline"><p>Loading the study…</p></section>
+
+  <section>
+    <h2>How many survive — read the 7-day point first</h2>
+    <p class="lede">Alive = top-pool liquidity ≥ $1,000 <b>and</b> 24h volume &gt; $0. Each point below is a <b>different birth cohort</b>, not the same tokens followed over time.</p>
+    <div id="curve"></div>
+    <h3>How sensitive is that to the $1,000 cutoff?</h3>
+    <div id="sensitivity"></div>
+  </section>
+
+  <section>
+    <h2>By first DEX (birth DEX)</h2>
+    <p class="lede">First DEX is where the token was born. Pump.fun, Raydium LaunchLab, Meteora DBC and Bags.fm are launchpads that appear as DEXes; the rest are plain DEXes. The bar shows each row's share of launches.</p>
+    <div class="agebtns" id="agebtns"></div>
+    <div id="bydex"></div>
+  </section>
+
+  <section>
+    <h2>Three launches, traced day by day</h2>
+    <p class="lede">Each card is one real token from the cohort, re-checked live against the CoinGecko API before publishing. Bars are daily trading volume (GeckoTerminal OHLCV).</p>
+    <div class="cards" id="examples"></div>
+  </section>
+
+  <section>
+    <h2>How fast the list itself thins out</h2>
+    <p class="lede">Pools listed per hour of creation time. The index returns far fewer pools per hour for older launches — so read the 14d and 30d points as “among pools still listed”, not “among all launches ever”.</p>
+    <div id="density"></div>
+  </section>
+
+  <section>
+    <h2>Shareable takeaway</h2>
+    <div class="share">
+      <div class="share-text" id="sharetext"></div>
+      <button class="btn" id="copybtn" type="button">Copy</button>
+      <a class="btn ghost" href="/api/cohort.csv">Download cohort (CSV)</a>
+      <a class="btn ghost" href="/api/cohort.json">Cohort (JSON)</a>
+    </div>
+  </section>
+
+  <section class="method">
+    <h2>Methodology &amp; limitations — read before quoting a number</h2>
+    <ul>
+      <li><b>Cohorts.</b> <span id="cohortlist"></span> Each is a complete census of pools created in that UTC window (CoinGecko pools megafilter, sorted by pool creation time). Token-level: deduplicated by mint; birth = the token’s earliest pool; tokens born before the window are excluded; current state = the token’s largest-reserve pool. A Pump.fun token can graduate to PumpSwap, leaving a $0 birth pool behind while the token lives on.</li>
+      <li><b>Alive.</b> Largest-reserve pool has liquidity ≥ $1,000 <b>and</b> 24h volume &gt; $0 at fetch time. The table above also shows the rate at $100 and $10,000 so the headline is not an artefact of one cutoff, plus the share that traded in the last hour — a stricter, age-fair check.</li>
+      <li><b>The day-1 point is an upper bound.</b> At ~25 hours old, “24h volume” covers the token’s whole life including launch-day trading. Only 4.8% of day-1 tokens traded in the last hour.</li>
+      <li><b>The 7-day point is the most trustworthy.</b> Largest n (474) and the most complete census: dead pools are still listed at 7 days. By 14 and 30 days the index has shed most dead pools, so those points describe the listed set — that is also why the older points are higher instead of lower.</li>
+      <li><b>What the API cannot tell us.</b> No endpoint returns a pool’s liquidity at a past date, so median <i>peak</i> liquidity is UNAVAILABLE (median <i>current</i> reserve is reported instead). There is no complete birth census older than ~48h, and no exact-age snapshots. Missing data is stated as unavailable, never filled in.</li>
+      <li><b>FDV is not shown for dead tokens.</b> A drained pool can still print a huge FDV from a stale close price (see JENSEN: $25.7B on a $0.00000028 pool). The study never reports FDV for a dead token.</li>
+    </ul>
+  </section>
+</div></main>
+<footer>Launchpad Survival Atlas · Data: CoinGecko API (pools megafilter, token pools, pool OHLCV via GeckoTerminal) · Solana onchain DEX data · Method, probe notes and the full record script: see README.md and docs/API-PROBE.md in the repo.</footer>
+<script>
+const fmtUSD = (n) => {
+  if (n === null || n === undefined || Number.isNaN(n)) return 'n/a';
+  const a = Math.abs(n);
+  if (a >= 1e9) return '$' + (a / 1e9).toFixed(2) + 'B';
+  if (a >= 1e6) return '$' + (a / 1e6).toFixed(2) + 'M';
+  if (a >= 1e3) return '$' + (a / 1e3).toFixed(2) + 'K';
+  if (a >= 1) return '$' + a.toFixed(2);
+  if (a >= 0.01) return '$' + a.toFixed(4);
+  if (a > 0) return '$' + a.toFixed(8).replace(/0+$/, '').replace(/\.$/, '');
+  return '$0';
+};
+const fmtPct = (v) => (v === null || v === undefined ? 'n/a' : v.toFixed(1) + '%');
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const shortMint = (m) => m ? m.slice(0, 6) + '…' + m.slice(-4) : 'n/a';
+let study = null;
+let ageSel = '7d';
+
+function renderHeadline() {
+  const h = study.headline;
+  const d30 = study.slices.find((s) => s.age_label === '30d');
+  document.getElementById('headline').innerHTML = `
+    <div class="kicker">The headline — 7-day survival</div>
+    <div class="big">${fmtPct(h.alive_pct).replace('%', '<small>%</small>')}</div>
+    <p><b>of the Dec 1 cohort were still alive at 7 days — ${h.alive_n} of ${h.n} tokens.</b></p>
+    <p class="sub">Only ${fmtPct(h.alive_h1_pct)} traded in the last hour. At 30 days, ${fmtPct(d30.alive_pct)} of the listed Nov 8 cohort were alive (${d30.alive_n} of ${d30.n}) — but that set is small and pre-filtered by the index (see below), so the 7-day number is the headline.</p>`;
+  document.getElementById('asof').textContent =
+    `Data as of ${study.data_as_of.slice(0, 10)} · Cohorts: ` +
+    study.slices.map((s) => `${s.age_label} (${s.window_start.slice(0, 10)}, n=${s.n})`).join(' · ') +
+    ' · Data: CoinGecko API';
+}
+
+function renderCurve() {
+  const byAge = Object.fromEntries(study.slices.map((s) => [s.age_label, s]));
+  const card = (s, badge, badgeCls, cls) => `
+    <div class="cohort-card${cls ? ' ' + cls : ''}">
+      <div class="cage"><b>${s.age_label}</b><span class="badge ${badgeCls}">${badge}</span></div>
+      <div class="cpct">${fmtPct(s.alive_pct)}</div>
+      <div class="csub">${s.alive_n} of ${s.n} alive · 1h ${fmtPct(s.vol_h1_gt0_pct)}</div>
+    </div>`;
+  document.getElementById('curve').innerHTML = `
+    <div class="divider-note" style="border-top:0;margin-top:0;padding-top:0"><b>Not one curve.</b> Four separate cohorts — the 7-day point is the one to quote. The older points are higher because dead pools drop out of the CoinGecko index, <b>not because tokens revive</b>.</div>
+    <div class="cohort-grid">
+      ${card(byAge['7d'], 'the point to quote', 'red', 'hero')}
+      ${card(byAge['1d'], 'upper bound', 'amber', '')}
+      ${card(byAge['14d'], 'listed only', 'grey', 'listed')}
+      ${card(byAge['30d'], 'listed only · n=26', 'grey', 'listed')}
+    </div>
+    <p style="color:#5a6b80;font-size:13px">“1h” is the share that traded in the last hour — a stricter, age-fair check. The day-1 point is an upper bound (see methodology).</p>`;
+  document.getElementById('sensitivity').innerHTML = `<div class="table-scroll"><table>
+    <tr><th>Age</th><th class="num">Alive at $100</th><th class="num">Alive at $1,000</th><th class="num">Alive at $10,000</th></tr>
+    ${study.slices.map((s) => `<tr><td>${s.age_label}</td><td class="num">${fmtPct(s.sensitivity['100'].alive_pct)}</td><td class="num"><b>${fmtPct(s.sensitivity['1000'].alive_pct)}</b></td><td class="num">${fmtPct(s.sensitivity['10000'].alive_pct)}</td></tr>`).join('')}
+    </table></div>`;
+}
+
+function renderByDex() {
+  const ages = study.slices.map((s) => s.age_label);
+  document.getElementById('agebtns').innerHTML = ages.map((a) =>
+    `<button type="button" data-age="${a}" class="${a === ageSel ? 'active' : ''}">${a}</button>`).join('');
+  document.querySelectorAll('#agebtns button').forEach((b) => b.addEventListener('click', () => { ageSel = b.dataset.age; renderByDex(); }));
+  const s = study.slices.find((x) => x.age_label === ageSel);
+  const maxN = Math.max(1, ...s.by_dex.map((r) => r.n));
+  document.getElementById('bydex').innerHTML = `<div class="table-scroll wide"><table>
+    <tr><th>First DEX</th><th class="num">Launched</th><th class="num">Alive ${ageSel}</th><th class="num opt">Median liquidity</th><th class="num opt">Traded &lt;1h</th></tr>
+    ${s.by_dex.map((r) => `<tr><td>${esc(r.dex)}${r.small_n ? ' <span class="flag">(n&lt;5 — too small to read)</span>' : ''}</td>
+      <td class="num">${r.n}<div class="dexbar"><i style="width:${Math.max(2, Math.round((r.n / maxN) * 100))}%"></i></div></td>
+      <td class="num"><b>${fmtPct(r.alive_pct)}</b></td>
+      <td class="num opt">${fmtUSD(r.median_reserve_usd)}</td><td class="num opt">${fmtPct(r.vol_h1_gt0_pct)}</td></tr>`).join('')}
+    </table></div>
+    <p style="color:#5a6b80;font-size:13px">Median FDV is left out on purpose: for mostly-dead tokens it is a stale-price artefact. Median liquidity across all ${ageSel} tokens is ${fmtUSD(s.median_reserve_usd)} — the typical launch is an untouched bonding curve, not a market.</p>`;
+}
+
+function renderExamples() {
+  const exs = study.examples || [];
+  document.getElementById('examples').innerHTML = exs.map((e) => {
+    const rows = e.ohlcv || [];
+    const maxV = Math.max(0, ...rows.map((r) => r[5]));
+    const bars = rows.slice().reverse().map((r) => {
+      const d = new Date(r[0] * 1000).toISOString().slice(5, 10);
+      const h = maxV ? Math.max(4, Math.round((r[5] / maxV) * 100)) : 4;
+      return `<div class="mb ${r[5] <= 0 ? 'dead' : ''}" style="height:${h}%" title="${d}: ${fmtUSD(r[5])}"></div>`;
+    }).join('');
+    const dates = rows.length ? `${new Date(rows[rows.length - 1][0] * 1000).toISOString().slice(0, 10)} → ${new Date(rows[0][0] * 1000).toISOString().slice(0, 10)}` : 'no trading days';
+    return `<div class="card">
+      <span class="tag ${e.kind}">${e.kind === 'survivor' ? 'SURVIVOR' : e.kind === 'graduated' ? 'GRADUATED' : 'DEAD'}</span>
+      <h3>${esc(e.title)} — ${esc(e.symbol || 'unnamed')}</h3>
+      <div class="stat"><span>Liquidity</span><b>${fmtUSD(e.reserve_usd)}</b></div>
+      <div class="stat"><span>24h volume</span><b>${fmtUSD(e.h24_volume_usd)}</b></div>
+      <dl>
+        <dt>Born</dt><dd>${esc(e.birth_dex)} · <span style="white-space:nowrap">${esc((e.birth_created_at || '').slice(0, 10))}</span></dd>
+        <dt>Now on</dt><dd>${esc(e.top_pool_dex)}</dd>
+        <dt>Last-hour volume</dt><dd>${fmtUSD(e.h1_volume_usd)}</dd>
+        <dt>FDV</dt><dd>${e.fdv_usd === null ? 'not meaningful (see note)' : fmtUSD(e.fdv_usd)}</dd>
+        <dt>Active days</dt><dd>${rows.length} trading day${rows.length === 1 ? '' : 's'}</dd>
+      </dl>
+      <div class="mini-bars">${bars}</div>
+      <div class="mini-cap">Daily volume, ${esc(dates)} (oldest → newest) · Peak day ${fmtUSD(maxV)}</div>
+      <p class="note">${esc(e.note)}</p>
+      <p class="mint" title="${esc(e.mint)}">Mint ${shortMint(e.mint)}<br>Verified live ${esc((e.verified_at || '').slice(0, 10))}</p>
+    </div>`;
+  }).join('');
+}
+
+function renderDensity() {
+  document.getElementById('density').innerHTML = `<div class="table-scroll"><table>
+    <tr><th>Pool age</th><th class="num">Pools listed per hour of creation time</th><th class="num">Window</th></tr>
+    ${study.slices.map((s) => `<tr><td>${s.age_label}</td><td class="num">${s.index_pools_per_hour === null ? 'n/a' : s.index_pools_per_hour.toFixed(0)}</td><td class="num">${esc(s.window_start.slice(0, 10))} (${((new Date(s.window_end) - new Date(s.window_start)) / 3_600_000).toFixed(2)}h)</td></tr>`).join('')}
+    </table></div>`;
+  const medians = study.slices.map((s) => {
+    const sam = (study.ohlcv_samples || []).filter((x) => x.slice === s.age_label);
+    if (!sam.length) return null;
+    const vals = sam.map((x) => x.active_days_first_n).sort((a, b) => a - b);
+    return { age: s.age_label, median: vals[Math.floor(vals.length / 2)], n: sam.length };
+  }).filter(Boolean);
+  document.getElementById('density').insertAdjacentHTML('beforeend',
+    `<p style="color:#5a6b80;font-size:14px">OHLCV spot-checks (10 random tokens per cohort): median active days — ` +
+    medians.map((m) => `${m.age}: ${m.median} of ${m.age === '30d' ? 30 : m.age === '14d' ? 14 : m.age === '7d' ? 7 : 1} days (n=${m.n})`).join(' · ') +
+    `. A token that trades on only 1–2 days of its first week was never really alive.</p>`);
+}
+
+function renderShare() {
+  document.getElementById('sharetext').textContent = study.share_text || '';
+  document.getElementById('cohortlist').textContent =
+    study.slices.map((s) => `${s.age_label}: ${s.window_start.slice(0, 16).replace('T', ' ')}–${s.window_end.slice(11, 16)} UTC, ${s.n} tokens`).join('; ') + '.';
+}
+
+function fallbackCopy(txt, done) {
+  const ta = document.createElement('textarea');
+  ta.value = txt;
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch (e) { /* clipboard unavailable */ }
+  ta.remove();
+  done();
+}
+
+fetch('/api/study').then((r) => {
+  if (!r.ok) throw new Error('Study not available (HTTP ' + r.status + ')');
+  return r.json();
+}).then((s) => {
+  study = s;
+  renderHeadline(); renderCurve(); renderByDex(); renderExamples(); renderDensity(); renderShare();
+  document.getElementById('copybtn').addEventListener('click', (ev) => {
+    const txt = study.share_text || '';
+    const done = () => {
+      ev.target.textContent = 'Copied ✓';
+      setTimeout(() => { ev.target.textContent = 'Copy'; }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done).catch(() => fallbackCopy(txt, done));
+    } else {
+      fallbackCopy(txt, done);
+    }
+  });
+}).catch((e) => {
+  document.getElementById('headline').innerHTML = `<p class="err">Could not load the study: ${esc(e.message)}. The snapshot may not be recorded yet — run <code>node scripts/record-cohort.mjs</code> (see README).</p>`;
+});
+</script>
+</body>
+</html>
